@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DeepDimension Design System — Foundation Preview</title>
+
+<!-- Brand fonts -->
+<style>
+  /* Freesentation — body */
+  @font-face { font-family:'Freesentation'; font-weight:100; src:url('../brand/fonts/Freesentation-2.001/Freesentation-1Thin.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:200; src:url('../brand/fonts/Freesentation-2.001/Freesentation-2ExtraLight.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:300; src:url('../brand/fonts/Freesentation-2.001/Freesentation-3Light.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:400; src:url('../brand/fonts/Freesentation-2.001/Freesentation-4Regular.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:500; src:url('../brand/fonts/Freesentation-2.001/Freesentation-5Medium.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:600; src:url('../brand/fonts/Freesentation-2.001/Freesentation-6SemiBold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:700; src:url('../brand/fonts/Freesentation-2.001/Freesentation-7Bold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:800; src:url('../brand/fonts/Freesentation-2.001/Freesentation-8ExtraBold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'Freesentation'; font-weight:900; src:url('../brand/fonts/Freesentation-2.001/Freesentation-9Black.ttf') format('truetype'); font-display:swap; }
+
+  /* 에이투지체 — display */
+  @font-face { font-family:'A2GCH'; font-weight:100; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-1Thin.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:200; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-2ExtraLight.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:300; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-3Light.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:400; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-4Regular.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:500; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-5Medium.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:600; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-6SemiBold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:700; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-7Bold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:800; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-8ExtraBold.ttf') format('truetype'); font-display:swap; }
+  @font-face { font-family:'A2GCH'; font-weight:900; src:url('../brand/fonts/에이투지체-ttf-v1.001/에이투지체-9Black.ttf') format('truetype'); font-display:swap; }
+</style>
+
+<!-- Design tokens as CSS variables -->
+<style>
+:root {
+  /* Brand — Teal */
+  --teal-50:#f0f6f7; --teal-100:#c1d9de; --teal-200:#9ec1c6; --teal-300:#5c9396;
+  --teal-400:#297376; --teal-500:#23545b; --teal-600:#1d4951; --teal-700:#174045;
+  --teal-800:#093036; --teal-900:#013137;
+
+  /* Coral */
+  --coral-100:#ffe4e0; --coral-300:#ffa89f; --coral-500:#ff6b5e; --coral-700:#d94b3f; --coral-900:#8a2e25;
+
+  /* Gray */
+  --gray-0:#ffffff; --gray-50:#f7f9fa; --gray-100:#eef1f3; --gray-200:#dde2e6;
+  --gray-300:#c2c9d0; --gray-400:#9aa3ab; --gray-500:#6b757e; --gray-600:#4d5660;
+  --gray-700:#363d45; --gray-800:#21262b; --gray-900:#0f1316; --gray-1000:#000000;
+
+  /* Status */
+  --success-100:#d8f3e0; --success-500:#1fa363; --success-700:#147547;
+  --warning-100:#fff2cc; --warning-500:#f5a623; --warning-700:#a86d0f;
+  --error-100:#ffe1de; --error-500:#e53935; --error-700:#a8201d;
+  --info-100:#d6ecfb; --info-500:#2b8ee5; --info-700:#19609e;
+
+  /* Semantic */
+  --bg-default:var(--gray-0);
+  --bg-subtle:var(--gray-50);
+  --bg-muted:var(--gray-100);
+  --bg-brand-subtle:var(--teal-50);
+  --bg-inverse:var(--gray-900);
+
+  --text-strong:var(--gray-900);
+  --text-default:var(--gray-700);
+  --text-muted:var(--gray-500);
+  --text-on-brand:var(--gray-0);
+  --text-brand:var(--teal-500);
+  --text-accent:var(--coral-500);
+
+  --border-subtle:var(--gray-200);
+  --border-default:var(--gray-300);
+  --border-brand:var(--teal-500);
+
+  --action-primary:var(--teal-500);
+  --action-primary-hover:var(--teal-600);
+  --action-primary-active:var(--teal-700);
+  --action-accent:var(--coral-500);
+  --action-accent-hover:var(--coral-700);
+
+  /* Family */
+  --font-display:'A2GCH','에이투지체',system-ui,sans-serif;
+  --font-body:'Freesentation',system-ui,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+
+  /* Spacing */
+  --space-1:2px; --space-2:4px; --space-3:8px; --space-4:12px; --space-5:16px;
+  --space-6:20px; --space-7:24px; --space-8:32px; --space-9:40px; --space-10:48px;
+  --space-11:64px; --space-12:80px; --space-13:96px; --space-14:128px;
+
+  /* Radius */
+  --radius-xs:2px; --radius-sm:4px; --radius-md:8px; --radius-lg:12px;
+  --radius-xl:16px; --radius-2xl:24px; --radius-full:9999px;
+
+  /* Shadow */
+  --shadow-1:0 1px 2px rgba(13,39,44,.06), 0 1px 1px rgba(13,39,44,.04);
+  --shadow-2:0 2px 4px rgba(13,39,44,.08), 0 1px 2px rgba(13,39,44,.05);
+  --shadow-3:0 4px 8px rgba(13,39,44,.10), 0 2px 4px rgba(13,39,44,.06);
+  --shadow-4:0 8px 16px rgba(13,39,44,.12), 0 4px 8px rgba(13,39,44,.08);
+  --shadow-5:0 16px 32px rgba(13,39,44,.16), 0 8px 16px rgba(13,39,44,.10);
+  --shadow-6:0 24px 48px rgba(13,39,44,.20), 0 12px 24px rgba(13,39,44,.12);
+  --shadow-focus:0 0 0 3px rgba(35,84,91,.30);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font-body);
+  color: var(--text-default);
+  background: var(--bg-subtle);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+.wrap { max-width: 1200px; margin: 0 auto; padding: 48px 32px 96px; }
+
+header.brand {
+  background: linear-gradient(135deg, var(--teal-700) 0%, var(--teal-500) 50%, var(--teal-400) 100%);
+  color: var(--text-on-brand);
+  padding: 64px 32px;
+  border-radius: var(--radius-2xl);
+  margin-bottom: 48px;
+  box-shadow: var(--shadow-4);
+}
+header.brand .eyebrow {
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+header.brand h1 {
+  font-family: var(--font-display);
+  font-size: 56px; font-weight: 800; line-height: 1.1;
+  letter-spacing: -1px;
+  margin: 0 0 16px;
+}
+header.brand p {
+  font-size: 18px; opacity: 0.85; max-width: 640px;
+  margin: 0;
+}
+
+section { margin-bottom: 64px; }
+section > h2 {
+  font-family: var(--font-display);
+  font-size: 32px; font-weight: 700; line-height: 1.3;
+  color: var(--text-strong);
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+section > h2 .num {
+  display: inline-block;
+  font-size: 14px; font-weight: 600;
+  color: var(--text-brand);
+  background: var(--bg-brand-subtle);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  margin-right: 12px;
+  vertical-align: middle;
+  font-family: var(--font-body);
+  letter-spacing: 0;
+}
+section > p.desc {
+  color: var(--text-muted);
+  margin: 0 0 24px;
+  font-size: 15px;
+}
+
+/* === Color swatches === */
+.swatch-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+.swatch {
+  border-radius: var(--radius-md);
+  background: var(--gray-0);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+.swatch .chip {
+  height: 80px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 8px 10px;
+  color: rgba(255,255,255,.9);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+}
+.swatch .chip.dark-text { color: rgba(0,0,0,.7); }
+.swatch .meta {
+  padding: 8px 10px 10px;
+}
+.swatch .name {
+  font-size: 12px; font-weight: 600; color: var(--text-strong);
+  margin-bottom: 2px;
+}
+.swatch .hex {
+  font-family: var(--font-mono);
+  font-size: 11px; color: var(--text-muted);
+}
+
+.subcat { margin-bottom: 24px; }
+.subcat h3 {
+  font-family: var(--font-body);
+  font-size: 14px; font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+/* === Semantic preview cards === */
+.semantic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+.sem-card {
+  background: var(--bg-default);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-1);
+}
+.sem-card .sem-token {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.sem-card .sem-sample {
+  height: 60px; border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 13px;
+}
+
+/* === Typography preview === */
+.type-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: baseline;
+}
+.type-row:last-child { border-bottom: none; }
+.type-row .meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.type-row .meta strong {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-strong);
+  display: block;
+  margin-bottom: 4px;
+}
+.type-row .sample { color: var(--text-strong); }
+
+/* === Spacing visualizer === */
+.space-row { display: flex; flex-direction: column; gap: 12px; }
+.space-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  align-items: center;
+  gap: 16px;
+}
+.space-item .label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.space-item .bar {
+  background: var(--teal-500);
+  height: 16px;
+  border-radius: var(--radius-xs);
+}
+
+/* === Radius preview === */
+.radius-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+}
+.radius-card {
+  background: var(--bg-default);
+  border: 1px solid var(--border-subtle);
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow-1);
+}
+.radius-card .demo {
+  width: 64px; height: 64px;
+  background: linear-gradient(135deg, var(--teal-500), var(--teal-700));
+  margin: 0 auto 12px;
+}
+.radius-card .label {
+  font-family: var(--font-mono);
+  font-size: 11px; color: var(--text-muted);
+}
+.radius-card .label strong {
+  display: block; font-size: 13px;
+  font-family: var(--font-body);
+  color: var(--text-strong);
+  margin-bottom: 2px;
+}
+
+/* === Shadow preview === */
+.shadow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 24px;
+  padding: 24px 0;
+}
+.shadow-card {
+  background: var(--gray-0);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.shadow-card strong {
+  display: block; font-family: var(--font-body);
+  font-size: 13px; color: var(--text-strong);
+  margin-bottom: 4px;
+}
+
+/* === Components preview === */
+.demo-area {
+  background: var(--bg-default);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid var(--border-subtle);
+}
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--font-body);
+  font-size: 14px; font-weight: 600;
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-primary { background: var(--action-primary); color: var(--text-on-brand); }
+.btn-primary:hover { background: var(--action-primary-hover); box-shadow: var(--shadow-2); }
+.btn-accent { background: var(--action-accent); color: var(--gray-0); }
+.btn-accent:hover { background: var(--action-accent-hover); }
+.btn-ghost { background: transparent; color: var(--text-brand); border: 1px solid var(--border-default); }
+.btn-ghost:hover { background: var(--bg-brand-subtle); border-color: var(--border-brand); }
+.btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+
+.card-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.dd-card {
+  background: var(--bg-default);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-2);
+  transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid var(--border-subtle);
+}
+.dd-card:hover { box-shadow: var(--shadow-4); transform: translateY(-2px); }
+.dd-card .ttl {
+  font-family: var(--font-display); font-size: 20px; font-weight: 700;
+  color: var(--text-strong); margin: 0 0 8px;
+}
+.dd-card .body { font-size: 14px; color: var(--text-default); margin: 0 0 12px; }
+.dd-card .badge {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 4px 8px; border-radius: var(--radius-full);
+  background: var(--bg-brand-subtle); color: var(--text-brand);
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="brand">
+  <div class="eyebrow">DD Design System v0.1</div>
+  <h1>딥디멘션 디자인 시스템</h1>
+  <p>3D AI Visual Solution 의 비주얼 아이덴티티를 코드와 컴포넌트로 옮기는 기반 토큰입니다.</p>
+</header>
+
+<!-- ============ COLOR ============ -->
+<section>
+  <h2><span class="num">01</span>Color</h2>
+  <p class="desc">Teal 계열을 중심으로, Coral 액센트와 Cool-tone Gray, Status 컬러로 구성됩니다.</p>
+
+  <div class="subcat">
+    <h3>Brand — Teal (9 steps)</h3>
+    <div class="swatch-row" id="teal-row"></div>
+  </div>
+
+  <div class="subcat">
+    <h3>Accent — Coral</h3>
+    <div class="swatch-row" id="coral-row"></div>
+  </div>
+
+  <div class="subcat">
+    <h3>Neutral — Gray (Cool tone)</h3>
+    <div class="swatch-row" id="gray-row"></div>
+  </div>
+
+  <div class="subcat">
+    <h3>Status</h3>
+    <div class="swatch-row" id="status-row"></div>
+  </div>
+
+  <div class="subcat" style="margin-top:32px">
+    <h3>Semantic — 실제 사용 토큰</h3>
+    <div class="semantic-grid" id="semantic-grid"></div>
+  </div>
+</section>
+
+<!-- ============ TYPOGRAPHY ============ -->
+<section>
+  <h2><span class="num">02</span>Typography</h2>
+  <p class="desc">에이투지체(디스플레이) + Freesentation(본문). 가나다라마바사 ABCDEFG 0123456789.</p>
+
+  <div class="demo-area" id="type-area"></div>
+</section>
+
+<!-- ============ SPACING ============ -->
+<section>
+  <h2><span class="num">03</span>Spacing</h2>
+  <p class="desc">4px base. 모든 여백은 이 스케일에서만 선택합니다.</p>
+  <div class="demo-area">
+    <div class="space-row" id="space-row"></div>
+  </div>
+</section>
+
+<!-- ============ RADIUS ============ -->
+<section>
+  <h2><span class="num">04</span>Radius</h2>
+  <p class="desc">모서리 둥글기. 한 화면에 2~3종만 섞어 사용 권장.</p>
+  <div class="radius-grid" id="radius-grid"></div>
+</section>
+
+<!-- ============ SHADOW ============ -->
+<section>
+  <h2><span class="num">05</span>Shadow / Elevation</h2>
+  <p class="desc">"입체감"이라는 브랜드 코어 컨셉의 시각적 표현. Teal 톤이 섞인 그림자로 화면 전체가 brand에 통합됩니다.</p>
+  <div class="shadow-grid" id="shadow-grid"></div>
+</section>
+
+<!-- ============ COMPONENTS ============ -->
+<section>
+  <h2><span class="num">06</span>토큰으로 만든 미리보기 컴포넌트</h2>
+  <p class="desc">위 토큰만 사용해서 그린 간단한 UI. 실제 컴포넌트는 추후 단계에서 정식 정의됩니다.</p>
+
+  <div class="demo-area">
+    <h3 style="font-family:var(--font-body); font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.08em; margin:0 0 16px;">Buttons</h3>
+    <div class="btn-group">
+      <button class="btn btn-primary">Primary Action</button>
+      <button class="btn btn-accent">Accent Action</button>
+      <button class="btn btn-ghost">Ghost Action</button>
+    </div>
+
+    <h3 style="font-family:var(--font-body); font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.08em; margin:32px 0 16px;">Cards</h3>
+    <div class="card-demo">
+      <div class="dd-card">
+        <span class="badge">3D AI</span>
+        <h4 class="ttl" style="margin-top:12px">딥러닝 비전 모델</h4>
+        <p class="body">3D 공간 인식과 객체 분할을 동시에 수행하는 통합 파이프라인.</p>
+      </div>
+      <div class="dd-card">
+        <span class="badge" style="background:var(--coral-100); color:var(--coral-900)">NEW</span>
+        <h4 class="ttl" style="margin-top:12px">리얼타임 렌더링</h4>
+        <p class="body">엣지 디바이스에서 60fps 처리 가능한 경량화 모델.</p>
+      </div>
+      <div class="dd-card">
+        <span class="badge">SDK</span>
+        <h4 class="ttl" style="margin-top:12px">개발자 도구</h4>
+        <p class="body">Python / TypeScript / Swift 바인딩 제공.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script>
+// === Data ===
+const TEAL = [
+  ['50','#f0f6f7'], ['100','#c1d9de'], ['200','#9ec1c6'], ['300','#5c9396'],
+  ['400','#297376'], ['500','#23545b'], ['600','#1d4951'], ['700','#174045'],
+  ['800','#093036'], ['900','#013137']
+];
+const CORAL = [['100','#ffe4e0'],['300','#ffa89f'],['500','#ff6b5e'],['700','#d94b3f'],['900','#8a2e25']];
+const GRAY = [
+  ['0','#ffffff'],['50','#f7f9fa'],['100','#eef1f3'],['200','#dde2e6'],
+  ['300','#c2c9d0'],['400','#9aa3ab'],['500','#6b757e'],['600','#4d5660'],
+  ['700','#363d45'],['800','#21262b'],['900','#0f1316'],['1000','#000000']
+];
+const STATUS = [
+  ['success-100','#d8f3e0'],['success-500','#1fa363'],['success-700','#147547'],
+  ['warning-100','#fff2cc'],['warning-500','#f5a623'],['warning-700','#a86d0f'],
+  ['error-100','#ffe1de'],['error-500','#e53935'],['error-700','#a8201d'],
+  ['info-100','#d6ecfb'],['info-500','#2b8ee5'],['info-700','#19609e']
+];
+
+const SEMANTIC = [
+  {token:'color-bg-default', bg:'var(--bg-default)', fg:'var(--text-default)'},
+  {token:'color-bg-subtle', bg:'var(--bg-subtle)', fg:'var(--text-default)'},
+  {token:'color-bg-brand-subtle', bg:'var(--bg-brand-subtle)', fg:'var(--text-brand)'},
+  {token:'color-bg-inverse', bg:'var(--bg-inverse)', fg:'var(--text-on-brand)'},
+  {token:'color-action-primary', bg:'var(--action-primary)', fg:'var(--text-on-brand)'},
+  {token:'color-action-accent', bg:'var(--action-accent)', fg:'var(--gray-0)'},
+];
+
+const TYPE = [
+  ['display-1', 56, 800, 'display', 'lh 64 / -1px', '딥디멘션 Design System'],
+  ['display-2', 48, 800, 'display', 'lh 56 / -1px', '3D AI Visual Solution'],
+  ['title-1', 32, 700, 'display', 'lh 40 / -0.5px', '페이지 타이틀'],
+  ['title-2', 24, 700, 'display', 'lh 32 / -0.3px', '섹션 타이틀'],
+  ['title-3', 20, 600, 'display', 'lh 28', '카드 타이틀'],
+  ['heading-1', 18, 600, 'body', 'lh 26', '문단 헤딩'],
+  ['heading-2', 16, 600, 'body', 'lh 24', '소제목'],
+  ['body-1', 16, 400, 'body', 'lh 26', '본문 — 사용자에게 전달하려는 내용을 가장 자주 담는 크기. 16px이 모바일/웹 모두 가독성 sweet spot.'],
+  ['body-2', 14, 400, 'body', 'lh 22', '보조 본문 — 카드 안 설명, 메타 텍스트 등.'],
+  ['label-1', 14, 500, 'body', 'lh 20', '버튼 라벨, UI 컨트롤'],
+  ['label-2', 13, 500, 'body', 'lh 18', '작은 라벨'],
+  ['caption-1', 12, 400, 'body', 'lh 16', '캡션, 메타데이터'],
+  ['caption-2', 11, 400, 'body', 'lh 14', '매우 작은 보조 텍스트'],
+];
+
+const SPACE = [
+  ['1', 2], ['2', 4], ['3', 8], ['4', 12], ['5', 16], ['6', 20], ['7', 24],
+  ['8', 32], ['9', 40], ['10', 48], ['11', 64], ['12', 80], ['13', 96], ['14', 128]
+];
+const RADIUS = [['none',0],['xs',2],['sm',4],['md',8],['lg',12],['xl',16],['2xl',24],['full',9999]];
+const SHADOW = [
+  ['shadow-1','0 1px 2px rgba(13,39,44,.06), 0 1px 1px rgba(13,39,44,.04)'],
+  ['shadow-2','0 2px 4px rgba(13,39,44,.08), 0 1px 2px rgba(13,39,44,.05)'],
+  ['shadow-3','0 4px 8px rgba(13,39,44,.10), 0 2px 4px rgba(13,39,44,.06)'],
+  ['shadow-4','0 8px 16px rgba(13,39,44,.12), 0 4px 8px rgba(13,39,44,.08)'],
+  ['shadow-5','0 16px 32px rgba(13,39,44,.16), 0 8px 16px rgba(13,39,44,.10)'],
+  ['shadow-6','0 24px 48px rgba(13,39,44,.20), 0 12px 24px rgba(13,39,44,.12)']
+];
+
+// === Render helpers ===
+function hexLuminance(hex) {
+  const r = parseInt(hex.substr(1,2),16)/255;
+  const g = parseInt(hex.substr(3,2),16)/255;
+  const b = parseInt(hex.substr(5,2),16)/255;
+  return 0.2126*r + 0.7152*g + 0.0722*b;
+}
+function swatchHTML(prefix, [name, hex]) {
+  const isDark = hexLuminance(hex) > 0.6;
+  return `
+    <div class="swatch">
+      <div class="chip ${isDark ? 'dark-text' : ''}" style="background:${hex}">${hex}</div>
+      <div class="meta">
+        <div class="name">${prefix}-${name}</div>
+        <div class="hex">${hex}</div>
+      </div>
+    </div>`;
+}
+document.getElementById('teal-row').innerHTML = TEAL.map(c => swatchHTML('teal', c)).join('');
+document.getElementById('coral-row').innerHTML = CORAL.map(c => swatchHTML('coral', c)).join('');
+document.getElementById('gray-row').innerHTML = GRAY.map(c => swatchHTML('gray', c)).join('');
+document.getElementById('status-row').innerHTML = STATUS.map(c => {
+  const [name, hex] = c;
+  const isDark = hexLuminance(hex) > 0.6;
+  return `
+    <div class="swatch">
+      <div class="chip ${isDark ? 'dark-text' : ''}" style="background:${hex}">${hex}</div>
+      <div class="meta">
+        <div class="name">${name}</div>
+        <div class="hex">${hex}</div>
+      </div>
+    </div>`;
+}).join('');
+
+document.getElementById('semantic-grid').innerHTML = SEMANTIC.map(s => `
+  <div class="sem-card">
+    <div class="sem-token">${s.token}</div>
+    <div class="sem-sample" style="background:${s.bg}; color:${s.fg}">Aa</div>
+  </div>`).join('');
+
+document.getElementById('type-area').innerHTML = TYPE.map(([name, size, weight, family, hint, text]) => `
+  <div class="type-row">
+    <div class="meta">
+      <strong>text-${name}</strong>
+      ${size}px · ${weight} · ${family}<br>${hint}
+    </div>
+    <div class="sample" style="font-family: var(--font-${family}); font-size:${size}px; font-weight:${weight}; line-height:1.3;">${text}</div>
+  </div>`).join('');
+
+document.getElementById('space-row').innerHTML = SPACE.map(([n,px]) => `
+  <div class="space-item">
+    <div class="label">space-${n} · ${px}px</div>
+    <div class="bar" style="width:${px}px"></div>
+  </div>`).join('');
+
+document.getElementById('radius-grid').innerHTML = RADIUS.map(([n,px]) => `
+  <div class="radius-card">
+    <div class="demo" style="border-radius:${px === 9999 ? '9999px' : px+'px'}"></div>
+    <div class="label"><strong>radius-${n}</strong>${px === 9999 ? 'full' : px+'px'}</div>
+  </div>`).join('');
+
+document.getElementById('shadow-grid').innerHTML = SHADOW.map(([n,sh]) => `
+  <div class="shadow-card" style="box-shadow:${sh}">
+    <strong>${n}</strong>elevation
+  </div>`).join('');
+</script>
+</body>
+</html>
