@@ -11,15 +11,12 @@
       "import": "./dist/index.js"
     },
     "./css": "./dist/tokens.css",
-    "./tailwind": {
-      "types": "./dist/tailwind.d.ts",
-      "import": "./dist/tailwind.js"
-    },
-    "./source": "./src/tokens.json"
+    "./tailwind.css": "./dist/tailwind.css",
+    "./typography.css": "./dist/typography.css",
+    "./source": "./dist/tokens.json"
   },
   "files": [
-    "dist",
-    "src/tokens.json"
+    "dist"
   ],
   "scripts": {
     "build": "node ./scripts/build.mjs",

@@ -1,0 +1,11 @@
+@import "@deepdimension/tokens/tailwind.css";
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+@source "../../../packages/ui/src/**/*.stories.{ts,tsx}";
+
+html,
+body {
+  font-family: var(--font-body);
+  color: var(--text-default);
+  background: var(--bg-default);
+  margin: 0;
+}
