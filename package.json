@@ -1,0 +1,23 @@
+{
+  "name": "deepdimension-design-system",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DeepDimension Design System (3DS) — tokens, components, and docs",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter='./packages/*' run build",
+    "build:tokens": "pnpm --filter @deepdimension/tokens run build",
+    "build:ui": "pnpm --filter @deepdimension/ui run build",
+    "dev": "pnpm -r --parallel run dev",
+    "docs": "pnpm --filter docs run dev",
+    "clean": "pnpm -r run clean && rm -rf node_modules",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
