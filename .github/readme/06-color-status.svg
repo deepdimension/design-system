@@ -24,17 +24,17 @@
         <g transform="translate(16 16)">
           <rect width="232" height="48" rx="10" fill="#d8f3e0"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#147547">success-100</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#147547">#d8f3e0</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#147547">#d8f3e0</text>
         </g>
         <g transform="translate(16 76)">
           <rect width="232" height="48" rx="10" fill="#1fa363"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">success-500</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#1fa363</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#1fa363</text>
         </g>
         <g transform="translate(16 136)">
           <rect width="232" height="48" rx="10" fill="#147547"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">success-700</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#147547</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#147547</text>
         </g>
         <!-- sample -->
         <g transform="translate(16 196)">
@@ -53,17 +53,17 @@
         <g transform="translate(16 16)">
           <rect width="232" height="48" rx="10" fill="#fff2cc"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#a86d0f">warning-100</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a86d0f">#fff2cc</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a86d0f">#fff2cc</text>
         </g>
         <g transform="translate(16 76)">
           <rect width="232" height="48" rx="10" fill="#f5a623"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">warning-500</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#f5a623</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#f5a623</text>
         </g>
         <g transform="translate(16 136)">
           <rect width="232" height="48" rx="10" fill="#a86d0f"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">warning-700</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a86d0f</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a86d0f</text>
         </g>
         <g transform="translate(16 196)">
           <rect width="120" height="28" rx="14" fill="#fff2cc"/>
@@ -81,17 +81,17 @@
         <g transform="translate(16 16)">
           <rect width="232" height="48" rx="10" fill="#ffe1de"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#a8201d">error-100</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a8201d">#ffe1de</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a8201d">#ffe1de</text>
         </g>
         <g transform="translate(16 76)">
           <rect width="232" height="48" rx="10" fill="#e53935"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">error-500</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#e53935</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#e53935</text>
         </g>
         <g transform="translate(16 136)">
           <rect width="232" height="48" rx="10" fill="#a8201d"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">error-700</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a8201d</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a8201d</text>
         </g>
         <g transform="translate(16 196)">
           <rect width="144" height="28" rx="14" fill="#ffe1de"/>
@@ -109,17 +109,17 @@
         <g transform="translate(16 16)">
           <rect width="232" height="48" rx="10" fill="#d6ecfb"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#19609e">info-100</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#19609e">#d6ecfb</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#19609e">#d6ecfb</text>
         </g>
         <g transform="translate(16 76)">
           <rect width="232" height="48" rx="10" fill="#2b8ee5"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">info-500</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#2b8ee5</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#2b8ee5</text>
         </g>
         <g transform="translate(16 136)">
           <rect width="232" height="48" rx="10" fill="#19609e"/>
           <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">info-700</text>
-          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#19609e</text>
+          <text class="mono"     x="216" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#19609e</text>
         </g>
         <g transform="translate(16 196)">
           <rect width="100" height="28" rx="14" fill="#d6ecfb"/>
