@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 32" width="220" height="32" role="img" aria-label="DeepDimension Design System">
+  <text x="0" y="22"
+    font-family="에이투지체, A2GCH, Pretendard, system-ui, sans-serif"
+    font-weight="800"
+    font-size="22"
+    letter-spacing="-0.5"
+    fill="#23545b">DeepDimension</text>
+  <circle cx="192" cy="14" r="4" fill="#ff6b5e"/>
+</svg>

@@ -4,14 +4,15 @@ import { cn } from "../lib/cn";
 
 const inputVariants = cva(
   [
-    "block w-full",
-    "bg-[var(--bg-default)] text-[var(--text-default)]",
+    "block w-full font-[inherit]",
+    "bg-[var(--bg-default)] text-[var(--text-default)] tabular-nums",
     "border border-[var(--border-default)] rounded-[var(--radius-md)]",
     "placeholder:text-[var(--text-muted)]",
-    "transition-colors duration-150 ease-[var(--easing-standard)]",
+    "transition-[border-color,box-shadow,background] duration-200 ease-[var(--easing-emphasis)]",
+    "hover:border-[var(--border-strong)]",
     "focus:outline-none focus:border-[var(--border-brand)] focus:shadow-[var(--shadow-focus)]",
-    "disabled:bg-[var(--bg-muted)] disabled:text-[var(--text-disabled)] disabled:cursor-not-allowed",
-    "aria-[invalid=true]:border-[var(--color-error-500)] aria-[invalid=true]:focus:shadow-[0_0_0_3px_rgba(229,57,53,0.30)]",
+    "disabled:bg-[var(--bg-muted)] disabled:text-[var(--text-disabled)] disabled:cursor-not-allowed disabled:hover:border-[var(--border-default)]",
+    "aria-[invalid=true]:border-[var(--color-error-500)] aria-[invalid=true]:focus:shadow-[0_0_0_2px_#ffffff,0_0_0_5px_rgba(229,57,53,0.32)]",
   ].join(" "),
   {
     variants: {

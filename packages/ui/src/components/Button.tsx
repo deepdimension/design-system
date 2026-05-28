@@ -12,7 +12,9 @@ const buttonVariants = cva(
   [
     "inline-flex items-center justify-center gap-2 select-none whitespace-nowrap",
     "font-medium",
-    "transition-[background,color,box-shadow,transform] duration-150 ease-[var(--easing-standard)]",
+    "transition-[background,color,box-shadow,transform] duration-150 ease-[var(--easing-emphasis)]",
+    "active:scale-[0.97]",
+    "disabled:active:scale-100",
     FOCUS_RING,
     "disabled:cursor-not-allowed disabled:bg-none disabled:bg-[var(--action-disabled-bg)] disabled:text-[var(--action-disabled-text)] disabled:shadow-none disabled:hover:bg-[var(--action-disabled-bg)]",
   ].join(" "),
