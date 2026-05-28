@@ -28,9 +28,85 @@ const pkgDir = resolve(__dirname, "..");
 const rootDir = resolve(pkgDir, "../..");
 const sourceTokens = resolve(rootDir, "00-foundation/tokens.json");
 const distDir = resolve(pkgDir, "dist");
+const fontsSrcDir = resolve(rootDir, "brand/fonts");
+const fontsDistDir = resolve(distDir, "fonts");
 
 mkdirSync(distDir, { recursive: true });
+mkdirSync(fontsDistDir, { recursive: true });
 copyFileSync(sourceTokens, resolve(distDir, "tokens.json"));
+
+// ---------- Brand fonts ----------
+// Copy .ttf files out of brand/fonts/ into dist/fonts/ with web-safe names,
+// then emit fonts.css with @font-face declarations for both families.
+
+const weightNames = [
+  ["1Thin", 100, "Thin"],
+  ["2ExtraLight", 200, "ExtraLight"],
+  ["3Light", 300, "Light"],
+  ["4Regular", 400, "Regular"],
+  ["5Medium", 500, "Medium"],
+  ["6SemiBold", 600, "SemiBold"],
+  ["7Bold", 700, "Bold"],
+  ["8ExtraBold", 800, "ExtraBold"],
+  ["9Black", 900, "Black"],
+];
+
+const fontFamilies = [
+  {
+    family: "Freesentation",
+    aliases: [],
+    sourceDir: "Freesentation-2.001",
+    sourcePrefix: "Freesentation-",
+    destPrefix: "Freesentation-",
+  },
+  {
+    family: "에이투지체",
+    aliases: ["A2GCH"],
+    sourceDir: "에이투지체-ttf-v1.001",
+    sourcePrefix: "에이투지체-",
+    destPrefix: "A2GCH-",
+  },
+];
+
+const fontFaceBlocks = [];
+for (const f of fontFamilies) {
+  for (const [srcSuffix, weight, destSuffix] of weightNames) {
+    const sourceFile = resolve(
+      fontsSrcDir,
+      f.sourceDir,
+      `${f.sourcePrefix}${srcSuffix}.ttf`,
+    );
+    const destFileName = `${f.destPrefix}${destSuffix}.ttf`;
+    const destFile = resolve(fontsDistDir, destFileName);
+    copyFileSync(sourceFile, destFile);
+
+    for (const family of [f.family, ...f.aliases]) {
+      fontFaceBlocks.push(
+        [
+          `@font-face {`,
+          `  font-family: '${family}';`,
+          `  font-style: normal;`,
+          `  font-weight: ${weight};`,
+          `  font-display: swap;`,
+          `  src: url('./fonts/${destFileName}') format('truetype');`,
+          `}`,
+        ].join("\n"),
+      );
+    }
+  }
+}
+
+writeFileSync(
+  resolve(distDir, "fonts.css"),
+  [
+    "/* @deepdimension/tokens — brand fonts",
+    " * Auto-generated @font-face declarations for Freesentation (body) and",
+    " * 에이투지체 (display, aliased as A2GCH for Latin selectors). */",
+    "",
+    ...fontFaceBlocks,
+    "",
+  ].join("\n"),
+);
 
 // ---------- Custom transforms ----------
 
@@ -211,12 +287,16 @@ const sd = new StyleDictionary({
 await sd.hasInitialized;
 await sd.buildAllPlatforms();
 
-// Append typography utilities to tokens.css so a single import covers both.
+// Prepend @font-face imports and append typography utilities so a single
+// `@import "@deepdimension/tokens/css"` covers fonts, vars, and utilities.
 const tokensCssPath = resolve(distDir, "tokens.css");
 const typographyCssPath = resolve(distDir, "typography.css");
 const tokensCss = readFileSync(tokensCssPath, "utf8");
 const typographyCss = readFileSync(typographyCssPath, "utf8");
-writeFileSync(tokensCssPath, `${tokensCss}\n${typographyCss}`);
+writeFileSync(
+  tokensCssPath,
+  `@import "./fonts.css";\n\n${tokensCss}\n${typographyCss}`,
+);
 
 console.log("\n✓ @deepdimension/tokens built");
 console.log(`  source: ${sourceTokens}`);

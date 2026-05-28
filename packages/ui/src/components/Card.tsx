@@ -2,12 +2,18 @@ import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "../lib/cn";
 
+// Soft inset top highlight gives the surface a subtle "lit from above" feel.
+const SURFACE_HIGHLIGHT =
+  "before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-[linear-gradient(90deg,transparent_0%,rgba(255,255,255,0.55)_50%,transparent_100%)] before:rounded-t-[inherit]";
+
 const cardVariants = cva(
   [
+    "relative",
     "bg-[var(--bg-default)] text-[var(--text-default)]",
     "border border-[var(--border-subtle)]",
     "rounded-[var(--radius-lg)]",
     "p-6",
+    SURFACE_HIGHLIGHT,
   ].join(" "),
   {
     variants: {
@@ -18,9 +24,10 @@ const cardVariants = cva(
       },
       interactive: {
         true: [
-          "cursor-pointer transition-shadow",
-          "duration-150 ease-[var(--easing-standard)]",
-          "hover:shadow-[var(--shadow-3)]",
+          "cursor-pointer",
+          "transition-[transform,box-shadow] duration-200 ease-[var(--easing-emphasis)]",
+          "hover:shadow-[var(--shadow-4)] hover:-translate-y-0.5",
+          "active:translate-y-0 active:shadow-[var(--shadow-2)]",
           "focus-visible:outline-none focus-visible:shadow-[var(--shadow-focus)]",
         ].join(" "),
         false: "",
@@ -68,10 +75,7 @@ export const CardTitle = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <h3
     ref={ref}
-    className={cn(
-      "text-[var(--text-strong)] text-[18px] leading-[26px] font-semibold",
-      className,
-    )}
+    className={cn("text-title-3 text-[var(--text-strong)]", className)}
     {...props}
   />
 ));

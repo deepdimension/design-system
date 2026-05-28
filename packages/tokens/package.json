@@ -13,6 +13,8 @@
     "./css": "./dist/tokens.css",
     "./tailwind.css": "./dist/tailwind.css",
     "./typography.css": "./dist/typography.css",
+    "./fonts.css": "./dist/fonts.css",
+    "./fonts/*": "./dist/fonts/*",
     "./source": "./dist/tokens.json"
   },
   "files": [

@@ -12,14 +12,14 @@
 
 ## 1. Visual Theme & Atmosphere
 
-- **Mood:** Grounded · Considered · Confident
-- **Density:** Comfortable (not dense, not airy)
-- **Personality:** A teal-led, structured system with a warm coral accent. Looks like a serious enterprise product that still has a pulse.
+- **Mood:** Grounded · Considered · Approachable
+- **Density:** Comfortable, slightly generous (Toss-leaning — favor whitespace over information density)
+- **Personality:** A teal-led, structured system with a warm coral accent. Soft corners, soft shadows, gentle motion — a serious product that doesn't feel cold.
 
-Think *Linear meets Toss* — clean typography, deliberate whitespace, restrained color, with **one expressive accent** that only shows up when it matters.
+Think *Toss with a sharper structural backbone* — generous corner radii, soft multi-step shadows, deliberate whitespace, Korean-first typography, restrained color with **one expressive accent** that only shows up when it matters.
 
 **One-sentence guidance to Claude:**
-> Default to calm, structured, mostly-monochromatic layouts. Use teal for trust and primary action, coral *only* for emphasis (CTAs, badges, highlights). Never rainbow.
+> Default to calm, structured, mostly-monochromatic layouts with generous radius and soft shadows. Use teal for trust and primary action, coral *only* for emphasis (CTAs, badges, highlights). Lean human, not industrial. Never rainbow.
 
 ---
 
@@ -283,15 +283,17 @@ Disabled state (all variants): bg `--action-disabled-bg`, text `--action-disable
 
 ### 5.3 Radius
 
+Tossish — slightly rounder than enterprise-default to feel softer and more approachable while staying structured.
+
 | Token | Value | Use |
 |---|---|---|
 | `--radius-none` | 0       | edges |
-| `--radius-xs`   | 2px     | tags inside dense rows |
-| `--radius-sm`   | 4px     | small chips |
-| `--radius-md`   | 8px     | **default — buttons, inputs** |
-| `--radius-lg`   | 12px    | **cards, panels** |
-| `--radius-xl`   | 16px    | modals, hero surfaces |
-| `--radius-2xl`  | 24px    | feature cards |
+| `--radius-xs`   | 4px     | tags inside dense rows |
+| `--radius-sm`   | 6px     | small chips |
+| `--radius-md`   | 10px    | **default — buttons, inputs** |
+| `--radius-lg`   | 16px    | **cards, panels** |
+| `--radius-xl`   | 24px    | modals, hero surfaces |
+| `--radius-2xl`  | 32px    | feature cards, oversized CTAs |
 | `--radius-full` | 9999px  | avatar, pill |
 
 ### 5.4 Motion
