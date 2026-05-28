@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Type scale">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+    .meta  { font-weight: 500; fill: #6b757e; }
+    .row   { stroke: #eef1f3; }
+  </style>
+
+  <rect width="1200" height="820" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Type scale</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Display: <tspan font-weight="700" fill="#23545b">에이투지체 (A2GCH)</tspan> · Body: <tspan font-weight="700" fill="#23545b">Freesentation</tspan> · Fallbacks: Pretendard → Noto Sans KR → system sans. Korean is the default reader.</text>
+
+  <!-- divider -->
+  <line x1="40" y1="100" x2="1160" y2="100" stroke="#eef1f3"/>
+
+  <!-- Each row: name (left, monospace 13), sample (center), meta (right) -->
+  <!-- Row layout: name x=40, sample at x=240 (left-aligned), meta x=1160 (right-aligned) -->
+
+  <g transform="translate(0 144)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-display-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="56" font-weight="800" fill="#0f1316" letter-spacing="-1">Make 3D visible.</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">display · 56/64 · 800 · -1</text>
+  </g>
+  <line x1="40" y1="192" x2="1160" y2="192" class="row"/>
+
+  <g transform="translate(0 232)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-display-2</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="48" font-weight="800" fill="#0f1316" letter-spacing="-1">딥디멘션</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">display · 48/56 · 800 · -1</text>
+  </g>
+  <line x1="40" y1="276" x2="1160" y2="276" class="row"/>
+
+  <g transform="translate(0 312)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-title-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="32" font-weight="700" fill="#0f1316" letter-spacing="-0.5">Designed for Korean-first interfaces</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">display · 32/40 · 700 · -0.5</text>
+  </g>
+  <line x1="40" y1="348" x2="1160" y2="348" class="row"/>
+
+  <g transform="translate(0 380)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-title-2</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f1316" letter-spacing="-0.3">Section heading · 섹션 제목</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">display · 24/32 · 700 · -0.3</text>
+  </g>
+  <line x1="40" y1="412" x2="1160" y2="412" class="row"/>
+
+  <g transform="translate(0 444)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-title-3</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="20" font-weight="600" fill="#0f1316">Subsection · 서브섹션</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">display · 20/28 · 600</text>
+  </g>
+  <line x1="40" y1="472" x2="1160" y2="472" class="row"/>
+
+  <g transform="translate(0 504)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-heading-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="18" font-weight="600" fill="#0f1316">Card title · 카드 제목</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 18/26 · 600</text>
+  </g>
+  <line x1="40" y1="532" x2="1160" y2="532" class="row"/>
+
+  <g transform="translate(0 564)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-body-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="16" font-weight="400" fill="#363d45">Default body text — 16 / 26. Comfortable line-height for Korean.</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 16/26 · 400</text>
+  </g>
+  <line x1="40" y1="592" x2="1160" y2="592" class="row"/>
+
+  <g transform="translate(0 624)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-body-2</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="14" font-weight="400" fill="#363d45">Compact body — 14 / 22. Forms, dense lists, secondary copy.</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 14/22 · 400</text>
+  </g>
+  <line x1="40" y1="652" x2="1160" y2="652" class="row"/>
+
+  <g transform="translate(0 684)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-label-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="14" font-weight="500" fill="#0f1316">FORM LABEL · 이메일</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 14/20 · 500</text>
+  </g>
+  <line x1="40" y1="708" x2="1160" y2="708" class="row"/>
+
+  <g transform="translate(0 740)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-caption-1</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="12" font-weight="400" fill="#6b757e">Caption — supporting text, timestamps, helper text.</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 12/16 · 400</text>
+  </g>
+  <line x1="40" y1="764" x2="1160" y2="764" class="row"/>
+
+  <g transform="translate(0 790)">
+    <text class="mono"  x="40"   y="0" dominant-baseline="central" font-size="13" fill="#0f1316">.text-caption-2</text>
+    <text class="ui"    x="240"  y="0" dominant-baseline="central" font-size="11" font-weight="400" fill="#6b757e">Micro — disclaimers, legal, badges.</text>
+    <text class="ui meta" x="1160" y="0" text-anchor="end" dominant-baseline="central" font-size="11">body · 11/14 · 400</text>
+  </g>
+</svg>

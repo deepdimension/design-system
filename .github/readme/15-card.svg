@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Card — variants">
+  <defs>
+    <filter id="cRest" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#0d272c" flood-opacity="0.06"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="0.5" flood-color="#0d272c" flood-opacity="0.04"/>
+    </filter>
+    <filter id="cHover" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d272c" flood-opacity="0.10"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0d272c" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7c70"/>
+      <stop offset="100%" stop-color="#ff6b5e"/>
+    </linearGradient>
+    <style>
+      .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+      .sub   { font-weight: 500; fill: #6b757e; }
+      .pill  { font-weight: 700; }
+      .ct    { font-weight: 700; fill: #0f1316; letter-spacing: -0.2px; }
+      .cb    { font-weight: 400; fill: #4d5660; }
+      .btn   { font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="460" fill="#f7f9fa"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Card — three lives</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Resting · interactive (lifts on hover) · inverse. Border first, shadow only when it floats.</text>
+
+  <!-- Three cards 360w each, gap 24, total 1112, left margin 40 right 48 -->
+  <g transform="translate(40 110)">
+    <!-- Resting -->
+    <g filter="url(#cRest)">
+      <rect width="360" height="300" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+      <g transform="translate(24 24)">
+        <rect width="44" height="44" rx="12" fill="#f0f6f7"/>
+        <path d="M14 22 L20 28 L30 14" stroke="#23545b" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text class="ui ct" x="24" y="100" font-size="18">Token-driven surfaces</text>
+      <text class="ui cb" x="24" y="130" font-size="14">Every component reads from semantic</text>
+      <text class="ui cb" x="24" y="150" font-size="14">tokens — never primitives. Re-theme by</text>
+      <text class="ui cb" x="24" y="170" font-size="14">remapping, not by rewriting.</text>
+      <g transform="translate(24 208)">
+        <rect width="120" height="40" rx="10" fill="#23545b"/>
+        <rect width="120" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+        <text class="ui btn" x="60" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Explore</text>
+      </g>
+      <g transform="translate(156 208)">
+        <rect width="120" height="40" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+        <text class="ui btn" x="60" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#363d45">Docs</text>
+      </g>
+      <text class="ui pill" x="24" y="280" font-size="11" letter-spacing="1" fill="#6b757e">RESTING · --shadow-1</text>
+    </g>
+
+    <!-- Interactive / accent (lifted) -->
+    <g transform="translate(384 -8)" filter="url(#cHover)">
+      <rect width="360" height="300" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+      <g transform="translate(24 24)">
+        <rect width="44" height="44" rx="12" fill="#ffe4e0"/>
+        <text x="22" y="22" text-anchor="middle" dominant-baseline="central"
+              font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="800" fill="#8a2e25">!</text>
+      </g>
+      <g transform="translate(284 32)">
+        <rect width="60" height="22" rx="11" fill="#ffe4e0"/>
+        <text class="ui pill" x="30" y="11" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#8a2e25">Accent</text>
+      </g>
+      <text class="ui ct" x="24" y="100" font-size="18">One coral per view</text>
+      <text class="ui cb" x="24" y="130" font-size="14">The accent earns attention by appearing</text>
+      <text class="ui cb" x="24" y="150" font-size="14">rarely. Use it on the action you want</text>
+      <text class="ui cb" x="24" y="170" font-size="14">chosen.</text>
+      <g transform="translate(24 208)">
+        <rect width="180" height="40" rx="10" fill="url(#acc)"/>
+        <rect width="180" height="1"  rx="10" fill="#ffffff" opacity="0.14"/>
+        <text class="ui btn" x="90" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Start free trial</text>
+      </g>
+      <text class="ui pill" x="24" y="280" font-size="11" letter-spacing="1" fill="#6b757e">HOVER · --shadow-3</text>
+    </g>
+
+    <!-- Inverse / dark -->
+    <g transform="translate(768 0)" filter="url(#cRest)">
+      <rect width="360" height="300" rx="16" fill="#0f1316"/>
+      <g transform="translate(24 24)">
+        <rect width="44" height="44" rx="12" fill="#23545b"/>
+        <text x="22" y="22" text-anchor="middle" dominant-baseline="central"
+              font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff">3D</text>
+      </g>
+      <text class="ui ct" x="24" y="100" font-size="18" fill="#ffffff">Inverse surface</text>
+      <text class="ui cb" x="24" y="130" font-size="14" fill="#c2c9d0">Dark sections invert text + borders.</text>
+      <text class="ui cb" x="24" y="150" font-size="14" fill="#c2c9d0">Same tokens, different mapping.</text>
+      <g transform="translate(24 208)">
+        <rect width="140" height="40" rx="10" fill="#ffffff"/>
+        <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#0f1316">View tokens</text>
+      </g>
+      <g transform="translate(176 208)">
+        <rect width="160" height="40" rx="10" fill="transparent" stroke="#4d5660"/>
+        <text class="ui btn" x="80" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Storybook</text>
+      </g>
+      <text class="ui pill" x="24" y="280" font-size="11" letter-spacing="1" fill="#6b757e">INVERSE · --bg-inverse</text>
+    </g>
+  </g>
+</svg>

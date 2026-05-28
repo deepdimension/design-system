@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Button — variants and sizes">
+  <defs>
+    <linearGradient id="bPri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5f67"/>
+      <stop offset="100%" stop-color="#23545b"/>
+    </linearGradient>
+    <linearGradient id="bAcc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7c70"/>
+      <stop offset="100%" stop-color="#ff6b5e"/>
+    </linearGradient>
+    <linearGradient id="bDes" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ed4a47"/>
+      <stop offset="100%" stop-color="#e53935"/>
+    </linearGradient>
+    <style>
+      .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+      .sub   { font-weight: 500; fill: #6b757e; }
+      .pill  { font-weight: 700; }
+      .btn   { font-weight: 600; }
+      .col   { font-weight: 700; fill: #6b757e; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="520" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Button — variants × sizes</text>
+  <text class="ui sub" x="40" y="74" font-size="13">6 variants · 3 sizes · filled variants ship an inset top highlight (the brand surface signature).</text>
+
+  <!-- Column headers: variant labels at x=40, size labels across -->
+  <!-- Size columns: sm(120w), md(140w), lg(160w) -->
+  <!-- Layout: variant label x=40 width=180; then sm at x=240, md at x=400, lg at x=580; usage hint x=780 -->
+  <g transform="translate(40 130)" font-size="11">
+    <text class="ui col" x="0" y="0">VARIANT</text>
+    <text class="ui col" x="200" y="0">SM · 32h</text>
+    <text class="ui col" x="340" y="0">MD · 40h · default</text>
+    <text class="ui col" x="540" y="0">LG · 48h</text>
+    <text class="ui col" x="740" y="0">USAGE</text>
+  </g>
+
+  <!-- Row 1 — Primary -->
+  <g transform="translate(40 168)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">primary</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">filled · teal-500</text>
+    <!-- sm -->
+    <g transform="translate(200 4)">
+      <rect width="100" height="32" rx="10" fill="url(#bPri)"/>
+      <rect width="100" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="50" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Continue</text>
+    </g>
+    <!-- md -->
+    <g transform="translate(340 0)">
+      <rect width="140" height="40" rx="10" fill="url(#bPri)"/>
+      <rect width="140" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Get started</text>
+    </g>
+    <!-- lg -->
+    <g transform="translate(540 -4)">
+      <rect width="170" height="48" rx="10" fill="url(#bPri)"/>
+      <rect width="170" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="85" y="24" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#ffffff">Get started</text>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">Default CTA on every screen</text>
+  </g>
+
+  <!-- Row 2 — Accent -->
+  <g transform="translate(40 232)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">accent</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">filled · coral-500</text>
+    <g transform="translate(200 4)">
+      <rect width="100" height="32" rx="10" fill="url(#bAcc)"/>
+      <rect width="100" height="1"  rx="10" fill="#ffffff" opacity="0.14"/>
+      <text class="ui btn" x="50" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Try free</text>
+    </g>
+    <g transform="translate(340 0)">
+      <rect width="140" height="40" rx="10" fill="url(#bAcc)"/>
+      <rect width="140" height="1"  rx="10" fill="#ffffff" opacity="0.14"/>
+      <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Try demo</text>
+    </g>
+    <g transform="translate(540 -4)">
+      <rect width="170" height="48" rx="10" fill="url(#bAcc)"/>
+      <rect width="170" height="1"  rx="10" fill="#ffffff" opacity="0.14"/>
+      <text class="ui btn" x="85" y="24" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#ffffff">Start free trial</text>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">One per view — focal action</text>
+  </g>
+
+  <!-- Row 3 — Secondary -->
+  <g transform="translate(40 296)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">secondary</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">outline · neutral</text>
+    <g transform="translate(200 4)">
+      <rect width="100" height="32" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+      <text class="ui btn" x="50" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#363d45">Cancel</text>
+    </g>
+    <g transform="translate(340 0)">
+      <rect width="140" height="40" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+      <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#363d45">Learn more</text>
+    </g>
+    <g transform="translate(540 -4)">
+      <rect width="170" height="48" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+      <text class="ui btn" x="85" y="24" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#363d45">Browse catalog</text>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">Neutral pair beside primary</text>
+  </g>
+
+  <!-- Row 4 — Tertiary -->
+  <g transform="translate(40 360)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">tertiary</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">text · brand color</text>
+    <g transform="translate(200 4)">
+      <rect width="100" height="32" rx="10" fill="transparent"/>
+      <text class="ui btn" x="50" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#23545b">Read docs →</text>
+    </g>
+    <g transform="translate(340 0)">
+      <rect width="140" height="40" rx="10" fill="transparent"/>
+      <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#23545b">Read docs →</text>
+    </g>
+    <g transform="translate(540 -4)">
+      <rect width="170" height="48" rx="10" fill="transparent"/>
+      <text class="ui btn" x="85" y="24" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#23545b">Read docs →</text>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">Low-emphasis text link</text>
+  </g>
+
+  <!-- Row 5 — Destructive -->
+  <g transform="translate(40 424)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">destructive</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">filled · error-500</text>
+    <g transform="translate(200 4)">
+      <rect width="100" height="32" rx="10" fill="url(#bDes)"/>
+      <text class="ui btn" x="50" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Delete</text>
+    </g>
+    <g transform="translate(340 0)">
+      <rect width="140" height="40" rx="10" fill="url(#bDes)"/>
+      <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Delete project</text>
+    </g>
+    <g transform="translate(540 -4)">
+      <rect width="170" height="48" rx="10" fill="url(#bDes)"/>
+      <text class="ui btn" x="85" y="24" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#ffffff">Delete account</text>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">Destructive intent only</text>
+  </g>
+
+  <!-- Row 6 — Ghost -->
+  <g transform="translate(40 488)">
+    <text class="ui pill" x="0" y="20" dominant-baseline="central" font-size="13" fill="#0f1316">ghost</text>
+    <text class="ui" x="0" y="38" dominant-baseline="central" font-size="11" fill="#6b757e">icon · toolbar</text>
+    <g transform="translate(200 4)">
+      <rect width="32" height="32" rx="10" fill="#eef1f3"/>
+      <path d="M8 16 L14 22 L24 12" stroke="#363d45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(340 0)">
+      <rect width="40" height="40" rx="10" fill="#eef1f3"/>
+      <path d="M10 20 L17 27 L30 14" stroke="#363d45" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(540 -4)">
+      <rect width="48" height="48" rx="10" fill="#eef1f3"/>
+      <path d="M14 24 L21 31 L34 16" stroke="#363d45" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text class="ui" x="740" y="20" dominant-baseline="central" font-size="12" fill="#363d45">Toolbar / icon-only actions</text>
+  </g>
+</svg>

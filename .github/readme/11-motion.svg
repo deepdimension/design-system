@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Motion — durations and easings">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+    .axis  { stroke: #c2c9d0; stroke-width: 1; }
+    .curve { fill: none; stroke-width: 2.5; }
+  </style>
+
+  <rect width="1200" height="440" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Motion</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Five durations and five easings. Defaults: <tspan font-family="ui-monospace,Menlo,monospace" fill="#23545b">--duration-base · --easing-standard</tspan>.</text>
+
+  <!-- Durations panel (left) -->
+  <g transform="translate(40 110)">
+    <text class="ui pill" x="0" y="0" font-size="11" letter-spacing="1" fill="#6b757e">DURATION</text>
+    <g transform="translate(0 16)">
+      <rect width="500" height="280" rx="16" fill="#f7f9fa" stroke="#dde2e6"/>
+      <!-- 5 rows, label + bar + ms -->
+      <g transform="translate(24 40)" font-size="13">
+        <g><text class="mono" x="0" y="0" dominant-baseline="central" fill="#0f1316">--duration-instant</text>
+           <rect x="180" y="-5" width="0" height="10" fill="#23545b"/>
+           <text class="ui pill" x="190" y="0" dominant-baseline="central" fill="#6b757e">0 ms</text></g>
+        <g transform="translate(0 44)"><text class="mono" x="0" y="0" dominant-baseline="central" fill="#0f1316">--duration-fast</text>
+           <rect x="180" y="-5" width="60" height="10" rx="2" fill="#23545b"/>
+           <text class="ui pill" x="248" y="0" dominant-baseline="central" fill="#6b757e">150 ms · hover / focus</text></g>
+        <g transform="translate(0 88)"><text class="mono" x="0" y="0" dominant-baseline="central" fill="#0f1316">--duration-base</text>
+           <rect x="180" y="-5" width="100" height="10" rx="2" fill="#23545b"/>
+           <text class="ui pill" x="288" y="0" dominant-baseline="central" fill="#6b757e">250 ms · default</text></g>
+        <g transform="translate(0 132)"><text class="mono" x="0" y="0" dominant-baseline="central" fill="#0f1316">--duration-slow</text>
+           <rect x="180" y="-5" width="160" height="10" rx="2" fill="#23545b"/>
+           <text class="ui pill" x="348" y="0" dominant-baseline="central" fill="#6b757e">400 ms · enter/exit</text></g>
+        <g transform="translate(0 176)"><text class="mono" x="0" y="0" dominant-baseline="central" fill="#0f1316">--duration-slower</text>
+           <rect x="180" y="-5" width="240" height="10" rx="2" fill="#23545b"/>
+           <text class="ui pill" x="428" y="0" dominant-baseline="central" fill="#6b757e">600 ms · hero</text></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Easings panel (right) -->
+  <g transform="translate(580 110)">
+    <text class="ui pill" x="0" y="0" font-size="11" letter-spacing="1" fill="#6b757e">EASING</text>
+    <g transform="translate(0 16)">
+      <rect width="580" height="280" rx="16" fill="#f7f9fa" stroke="#dde2e6"/>
+
+      <!-- Plot box: 200x200 inside, at (24, 40) → (24, 40) to (224, 240) -->
+      <g transform="translate(24 40)">
+        <rect width="200" height="200" rx="8" fill="#ffffff" stroke="#dde2e6"/>
+        <!-- axes -->
+        <line x1="0"   y1="200" x2="200" y2="200" class="axis"/>
+        <line x1="0"   y1="0"   x2="0"   y2="200" class="axis"/>
+        <!-- guide dashed lines -->
+        <line x1="0" y1="0" x2="200" y2="200" stroke="#eef1f3"/>
+
+        <!-- linear -->
+        <path class="curve" stroke="#6b757e" d="M 0 200 L 200 0"/>
+        <!-- standard cubic-bezier(.4,0,.2,1) → curve: y=0..200, x=0..200; need control points -->
+        <!-- in 200 box: start (0,200) end (200,0), c1=(80,200) c2=(160,0) -->
+        <path class="curve" stroke="#23545b" d="M 0 200 C 80 200, 160 0, 200 0"/>
+        <!-- enter cubic-bezier(0,0,.2,1) -->
+        <path class="curve" stroke="#1fa363" d="M 0 200 C 0 200, 160 0, 200 0"/>
+        <!-- exit cubic-bezier(.4,0,1,1) -->
+        <path class="curve" stroke="#e53935" d="M 0 200 C 80 200, 200 0, 200 0"/>
+        <!-- emphasis cubic-bezier(.2,0,0,1) -->
+        <path class="curve" stroke="#ff6b5e" d="M 0 200 C 40 200, 0 0, 200 0"/>
+      </g>
+
+      <!-- Legend -->
+      <g transform="translate(260 60)" font-size="12">
+        <g>
+          <rect width="14" height="3" y="6" fill="#6b757e"/>
+          <text class="mono" x="22" y="8" dominant-baseline="central" fill="#0f1316">--easing-linear</text>
+        </g>
+        <g transform="translate(0 28)">
+          <rect width="14" height="3" y="6" fill="#23545b"/>
+          <text class="mono" x="22" y="8" dominant-baseline="central" fill="#0f1316">--easing-standard <tspan fill="#6b757e">· default</tspan></text>
+        </g>
+        <g transform="translate(0 56)">
+          <rect width="14" height="3" y="6" fill="#1fa363"/>
+          <text class="mono" x="22" y="8" dominant-baseline="central" fill="#0f1316">--easing-enter <tspan fill="#6b757e">· in</tspan></text>
+        </g>
+        <g transform="translate(0 84)">
+          <rect width="14" height="3" y="6" fill="#e53935"/>
+          <text class="mono" x="22" y="8" dominant-baseline="central" fill="#0f1316">--easing-exit <tspan fill="#6b757e">· out</tspan></text>
+        </g>
+        <g transform="translate(0 112)">
+          <rect width="14" height="3" y="6" fill="#ff6b5e"/>
+          <text class="mono" x="22" y="8" dominant-baseline="central" fill="#0f1316">--easing-emphasis <tspan fill="#6b757e">· accent</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

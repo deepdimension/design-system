@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Modal — dialog pattern">
+  <defs>
+    <filter id="mShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0d272c" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="8"  stdDeviation="8"  flood-color="#0d272c" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="mPri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5f67"/>
+      <stop offset="100%" stop-color="#23545b"/>
+    </linearGradient>
+    <style>
+      .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+      .sub   { font-weight: 500; fill: #6b757e; }
+      .pill  { font-weight: 700; }
+      .ct    { font-weight: 700; fill: #0f1316; letter-spacing: -0.3px; }
+      .cb    { font-weight: 400; fill: #4d5660; }
+      .btn   { font-weight: 600; }
+      .lbl   { font-weight: 500; fill: #0f1316; }
+    </style>
+  </defs>
+
+  <!-- Page beneath (blurred surface) -->
+  <rect width="1200" height="540" fill="#f7f9fa"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Modal</text>
+  <text class="ui sub" x="40" y="74" font-size="13">--radius-xl (24) · --shadow-5 · overlay <tspan font-family="ui-monospace,Menlo,monospace">rgba(13,39,44,.5)</tspan> · widths 480 / 640 / 800.</text>
+
+  <!-- Page chrome hint -->
+  <g transform="translate(40 110)" opacity="0.5">
+    <rect width="1120" height="60" rx="12" fill="#ffffff" stroke="#dde2e6"/>
+    <rect x="24" y="20" width="120" height="20" rx="6" fill="#eef1f3"/>
+    <rect x="960" y="14" width="140" height="32" rx="10" fill="#23545b" opacity="0.4"/>
+  </g>
+  <g transform="translate(40 190)" opacity="0.5">
+    <rect width="540" height="280" rx="14" fill="#ffffff" stroke="#dde2e6"/>
+    <rect x="24" y="24" width="160" height="14" rx="4" fill="#eef1f3"/>
+    <rect x="24" y="48" width="400" height="10" rx="3" fill="#eef1f3"/>
+    <rect x="24" y="64" width="380" height="10" rx="3" fill="#eef1f3"/>
+  </g>
+  <g transform="translate(604 190)" opacity="0.5">
+    <rect width="556" height="280" rx="14" fill="#ffffff" stroke="#dde2e6"/>
+    <rect x="24" y="24" width="180" height="14" rx="4" fill="#eef1f3"/>
+    <rect x="24" y="48" width="430" height="10" rx="3" fill="#eef1f3"/>
+  </g>
+
+  <!-- Overlay -->
+  <rect x="20" y="100" width="1160" height="420" rx="16" fill="#0d272c" opacity="0.50"/>
+
+  <!-- Modal (640w centered) -->
+  <g transform="translate(280 130)" filter="url(#mShadow)">
+    <rect width="640" height="360" rx="24" fill="#ffffff"/>
+
+    <!-- Header -->
+    <g transform="translate(32 32)">
+      <rect width="44" height="44" rx="12" fill="#ffe4e0"/>
+      <text x="22" y="22" text-anchor="middle" dominant-baseline="central"
+            font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="800" fill="#8a2e25">!</text>
+    </g>
+    <g transform="translate(564 36)">
+      <rect width="36" height="36" rx="10" fill="#f7f9fa"/>
+      <path d="M12 12 L24 24 M24 12 L12 24" stroke="#363d45" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <text class="ui ct" x="32" y="112" font-size="22">Delete this project?</text>
+    <text class="ui cb" x="32" y="146" font-size="14">This action permanently removes <tspan font-family="ui-monospace,Menlo,monospace" fill="#0f1316">deepdimension/design-system</tspan> and all</text>
+    <text class="ui cb" x="32" y="166" font-size="14">associated tokens. This cannot be undone.</text>
+
+    <!-- Input -->
+    <text class="ui lbl" x="32" y="206" dominant-baseline="central" font-size="13">Type project name to confirm</text>
+    <g transform="translate(32 220)">
+      <rect width="576" height="40" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+      <text class="ui" x="14" y="20" dominant-baseline="central" font-size="14" fill="#9aa3ab">design-system</text>
+    </g>
+
+    <!-- Footer actions -->
+    <g transform="translate(32 296)">
+      <rect width="576" height="1" fill="#eef1f3"/>
+    </g>
+    <g transform="translate(348 312)">
+      <rect width="120" height="40" rx="10" fill="#ffffff" stroke="#c2c9d0"/>
+      <text class="ui btn" x="60" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#363d45">Cancel</text>
+    </g>
+    <g transform="translate(480 312)">
+      <rect width="128" height="40" rx="10" fill="#e53935"/>
+      <text class="ui btn" x="64" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#ffffff">Delete project</text>
+    </g>
+  </g>
+</svg>

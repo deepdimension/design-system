@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Button states">
+  <defs>
+    <linearGradient id="sPri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5f67"/>
+      <stop offset="100%" stop-color="#23545b"/>
+    </linearGradient>
+    <linearGradient id="sPriH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#235058"/>
+      <stop offset="100%" stop-color="#1d4951"/>
+    </linearGradient>
+    <linearGradient id="sPriA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a4348"/>
+      <stop offset="100%" stop-color="#174045"/>
+    </linearGradient>
+    <style>
+      .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+      .sub   { font-weight: 500; fill: #6b757e; }
+      .pill  { font-weight: 700; }
+      .btn   { font-weight: 600; }
+      .col   { font-weight: 700; fill: #6b757e; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Button — five states</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Every interactive surface ships <tspan font-weight="700" fill="#23545b">default · hover · active · focus · disabled</tspan>. Missing states are bugs.</text>
+
+  <!-- 5 columns, 200w gap 24 → 5*200 + 4*24 = 1096 +40 = 1136. Start at x=40 -->
+  <g transform="translate(40 130)" text-anchor="middle">
+    <!-- default -->
+    <g>
+      <rect width="200" height="48" rx="10" fill="url(#sPri)"/>
+      <rect width="200" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="100" y="24" dominant-baseline="central" font-size="15" fill="#ffffff">Get started</text>
+      <text class="ui pill" x="100" y="76" dominant-baseline="central" font-size="11" letter-spacing="1" fill="#6b757e">DEFAULT</text>
+      <text class="mono" x="100" y="96" dominant-baseline="central" font-size="11" fill="#6b757e">teal-500</text>
+    </g>
+    <!-- hover -->
+    <g transform="translate(224 0)">
+      <rect width="200" height="48" rx="10" fill="url(#sPriH)"/>
+      <rect width="200" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="100" y="24" dominant-baseline="central" font-size="15" fill="#ffffff">Get started</text>
+      <text class="ui pill" x="100" y="76" dominant-baseline="central" font-size="11" letter-spacing="1" fill="#6b757e">HOVER</text>
+      <text class="mono" x="100" y="96" dominant-baseline="central" font-size="11" fill="#6b757e">teal-600</text>
+    </g>
+    <!-- active -->
+    <g transform="translate(448 2)">
+      <!-- scale(0.97) — represent by smaller rect with offset -->
+      <rect width="194" height="46" rx="10" x="3" y="0" fill="url(#sPriA)"/>
+      <rect width="194" height="1"  rx="10" x="3" y="0" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="100" y="24" dominant-baseline="central" font-size="15" fill="#ffffff">Get started</text>
+      <text class="ui pill" x="100" y="74" dominant-baseline="central" font-size="11" letter-spacing="1" fill="#6b757e">ACTIVE</text>
+      <text class="mono" x="100" y="94" dominant-baseline="central" font-size="11" fill="#6b757e">teal-700 · scale .97</text>
+    </g>
+    <!-- focus -->
+    <g transform="translate(672 0)">
+      <rect x="-3" y="-3" width="206" height="54" rx="13" fill="none" stroke="#23545b" stroke-opacity="0.30" stroke-width="6"/>
+      <rect width="200" height="48" rx="10" fill="url(#sPri)"/>
+      <rect width="200" height="1"  rx="10" fill="#ffffff" opacity="0.10"/>
+      <text class="ui btn" x="100" y="24" dominant-baseline="central" font-size="15" fill="#ffffff">Get started</text>
+      <text class="ui pill" x="100" y="76" dominant-baseline="central" font-size="11" letter-spacing="1" fill="#6b757e">FOCUS</text>
+      <text class="mono" x="100" y="96" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-focus</text>
+    </g>
+    <!-- disabled -->
+    <g transform="translate(896 0)">
+      <rect width="200" height="48" rx="10" fill="#dde2e6"/>
+      <text class="ui btn" x="100" y="24" dominant-baseline="central" font-size="15" fill="#9aa3ab">Get started</text>
+      <text class="ui pill" x="100" y="76" dominant-baseline="central" font-size="11" letter-spacing="1" fill="#6b757e">DISABLED</text>
+      <text class="mono" x="100" y="96" dominant-baseline="central" font-size="11" fill="#6b757e">gray-200 · gray-400</text>
+    </g>
+  </g>
+</svg>

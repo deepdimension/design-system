@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Status palette">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+  </style>
+
+  <rect width="1200" height="460" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Status — Semantic</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Status colors mean status. Don't use them as decoration. Every state has a 100/500/700 stop: surface · default · strong.</text>
+
+  <!-- 4 columns: 264w + 24 gap = 4 columns within 1120 width, left margin 40 -->
+  <!-- Each column: header + 3 swatches + sample badge -->
+  <g transform="translate(40 110)">
+
+    <!-- Success -->
+    <g>
+      <text class="ui pill" x="0" y="0" font-size="13" fill="#147547">SUCCESS</text>
+      <g transform="translate(0 16)">
+        <rect width="264" height="244" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+        <g transform="translate(16 16)">
+          <rect width="232" height="48" rx="10" fill="#d8f3e0"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#147547">success-100</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#147547">#d8f3e0</text>
+        </g>
+        <g transform="translate(16 76)">
+          <rect width="232" height="48" rx="10" fill="#1fa363"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">success-500</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#1fa363</text>
+        </g>
+        <g transform="translate(16 136)">
+          <rect width="232" height="48" rx="10" fill="#147547"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">success-700</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#147547</text>
+        </g>
+        <!-- sample -->
+        <g transform="translate(16 196)">
+          <rect width="120" height="28" rx="14" fill="#d8f3e0"/>
+          <circle cx="16" cy="14" r="4" fill="#1fa363"/>
+          <text class="ui" x="28" y="14" dominant-baseline="central" font-size="12" font-weight="500" fill="#147547">Saved</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Warning -->
+    <g transform="translate(288 0)">
+      <text class="ui pill" x="0" y="0" font-size="13" fill="#a86d0f">WARNING</text>
+      <g transform="translate(0 16)">
+        <rect width="264" height="244" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+        <g transform="translate(16 16)">
+          <rect width="232" height="48" rx="10" fill="#fff2cc"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#a86d0f">warning-100</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a86d0f">#fff2cc</text>
+        </g>
+        <g transform="translate(16 76)">
+          <rect width="232" height="48" rx="10" fill="#f5a623"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">warning-500</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#f5a623</text>
+        </g>
+        <g transform="translate(16 136)">
+          <rect width="232" height="48" rx="10" fill="#a86d0f"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">warning-700</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a86d0f</text>
+        </g>
+        <g transform="translate(16 196)">
+          <rect width="120" height="28" rx="14" fill="#fff2cc"/>
+          <circle cx="16" cy="14" r="4" fill="#f5a623"/>
+          <text class="ui" x="28" y="14" dominant-baseline="central" font-size="12" font-weight="500" fill="#a86d0f">Beta</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Error -->
+    <g transform="translate(576 0)">
+      <text class="ui pill" x="0" y="0" font-size="13" fill="#a8201d">ERROR</text>
+      <g transform="translate(0 16)">
+        <rect width="264" height="244" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+        <g transform="translate(16 16)">
+          <rect width="232" height="48" rx="10" fill="#ffe1de"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#a8201d">error-100</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#a8201d">#ffe1de</text>
+        </g>
+        <g transform="translate(16 76)">
+          <rect width="232" height="48" rx="10" fill="#e53935"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">error-500</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#e53935</text>
+        </g>
+        <g transform="translate(16 136)">
+          <rect width="232" height="48" rx="10" fill="#a8201d"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">error-700</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#a8201d</text>
+        </g>
+        <g transform="translate(16 196)">
+          <rect width="144" height="28" rx="14" fill="#ffe1de"/>
+          <circle cx="16" cy="14" r="4" fill="#e53935"/>
+          <text class="ui" x="28" y="14" dominant-baseline="central" font-size="12" font-weight="500" fill="#a8201d">Breaking</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Info -->
+    <g transform="translate(864 0)">
+      <text class="ui pill" x="0" y="0" font-size="13" fill="#19609e">INFO</text>
+      <g transform="translate(0 16)">
+        <rect width="264" height="244" rx="16" fill="#ffffff" stroke="#dde2e6"/>
+        <g transform="translate(16 16)">
+          <rect width="232" height="48" rx="10" fill="#d6ecfb"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#19609e">info-100</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#19609e">#d6ecfb</text>
+        </g>
+        <g transform="translate(16 76)">
+          <rect width="232" height="48" rx="10" fill="#2b8ee5"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">info-500</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#2b8ee5</text>
+        </g>
+        <g transform="translate(16 136)">
+          <rect width="232" height="48" rx="10" fill="#19609e"/>
+          <text class="ui pill" x="16" y="24" dominant-baseline="central" font-size="13" fill="#ffffff">info-700</text>
+          <text class="mono"     x="248" y="24" text-anchor="end" dominant-baseline="central" font-size="11" fill="#ffffff">#19609e</text>
+        </g>
+        <g transform="translate(16 196)">
+          <rect width="100" height="28" rx="14" fill="#d6ecfb"/>
+          <circle cx="16" cy="14" r="4" fill="#2b8ee5"/>
+          <text class="ui" x="28" y="14" dominant-baseline="central" font-size="12" font-weight="500" fill="#19609e">Info</text>
+        </g>
+      </g>
+    </g>
+
+  </g>
+</svg>

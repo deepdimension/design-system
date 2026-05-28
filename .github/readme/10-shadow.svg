@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Shadow elevation">
+  <defs>
+    <filter id="s1" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#0d272c" flood-opacity="0.06"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="0.5" flood-color="#0d272c" flood-opacity="0.04"/>
+    </filter>
+    <filter id="s2" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0d272c" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#0d272c" flood-opacity="0.05"/>
+    </filter>
+    <filter id="s3" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d272c" flood-opacity="0.10"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0d272c" flood-opacity="0.06"/>
+    </filter>
+    <filter id="s4" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0d272c" flood-opacity="0.12"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d272c" flood-opacity="0.08"/>
+    </filter>
+    <filter id="s5" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0d272c" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0d272c" flood-opacity="0.10"/>
+    </filter>
+    <filter id="s6" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#0d272c" flood-opacity="0.20"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0d272c" flood-opacity="0.12"/>
+    </filter>
+    <style>
+      .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+      .sub   { font-weight: 500; fill: #6b757e; }
+      .pill  { font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" fill="#f7f9fa"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Elevation · shadow</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Warm-cool shadow derived from teal-black (<tspan font-family="ui-monospace,Menlo,monospace">rgba(13,39,44, …)</tspan>). Prefer borders + spacing first — shadow only when surfaces float.</text>
+
+  <!-- 7 cards across (0–6), 140w + 24 gap, start x=40 -->
+  <g transform="translate(40 150)" text-anchor="middle">
+    <g>
+      <rect width="140" height="100" rx="14" fill="#ffffff" stroke="#dde2e6"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">flat</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-0</text>
+    </g>
+    <g transform="translate(164 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s1)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">resting</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-1</text>
+    </g>
+    <g transform="translate(328 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s2)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">tooltip</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-2</text>
+    </g>
+    <g transform="translate(492 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s3)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">hover</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-3</text>
+    </g>
+    <g transform="translate(656 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s4)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">popover</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-4</text>
+    </g>
+    <g transform="translate(820 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s5)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">modal</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-5</text>
+    </g>
+    <g transform="translate(984 0)">
+      <rect width="140" height="100" rx="14" fill="#ffffff" filter="url(#s6)"/>
+      <text class="ui pill" x="70" y="46" dominant-baseline="central" font-size="14" fill="#0f1316">spotlight</text>
+      <text class="mono"     x="70" y="124" dominant-baseline="central" font-size="11" fill="#6b757e">--shadow-6</text>
+    </g>
+  </g>
+
+  <!-- Focus ring -->
+  <g transform="translate(40 320)">
+    <text class="ui pill" x="0" y="0" font-size="11" letter-spacing="1" fill="#6b757e">A11Y · 2-STOP FOCUS RING</text>
+    <g transform="translate(180 -8)">
+      <rect x="-3" y="-3" width="166" height="38" rx="13" fill="none" stroke="#23545b" stroke-opacity="0.30" stroke-width="6"/>
+      <rect width="160" height="32" rx="10" fill="#23545b"/>
+      <text class="ui pill" x="80" y="16" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Focused button</text>
+    </g>
+    <text class="mono" x="380" y="8" dominant-baseline="central" font-size="12" fill="#174045">--shadow-focus: 0 0 0 3px rgba(35,84,91,.30)</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Spacing scale">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+  </style>
+
+  <rect width="1200" height="540" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Spacing</text>
+  <text class="ui sub" x="40" y="74" font-size="13">4px base · exponential bias. Used as <tspan font-weight="700" fill="#23545b">inset</tspan> (padding), <tspan font-weight="700" fill="#23545b">stack</tspan> (between siblings), <tspan font-weight="700" fill="#23545b">inline</tspan> (within a row).</text>
+
+  <!-- 15 rows, each a horizontal teal bar matching its px value -->
+  <!-- Row: name (mono, x=40), bar starting at x=200, px label after bar -->
+  <!-- Heights 24, line spacing 30 -->
+  <g transform="translate(0 110)" font-size="13">
+    <g><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-0</text>
+       <rect x="200" y="-1" width="1" height="2" fill="#c1d9de"/>
+       <text class="ui pill" x="208" y="0" dominant-baseline="central" fill="#6b757e">0 px</text></g>
+    <g transform="translate(0 28)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-1</text>
+       <rect x="200" y="-3" width="2" height="6" rx="1" fill="#23545b"/>
+       <text class="ui pill" x="212" y="0" dominant-baseline="central" fill="#6b757e">2 px</text></g>
+    <g transform="translate(0 56)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-2</text>
+       <rect x="200" y="-4" width="4" height="8" rx="1" fill="#23545b"/>
+       <text class="ui pill" x="214" y="0" dominant-baseline="central" fill="#6b757e">4 px</text></g>
+    <g transform="translate(0 84)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-3</text>
+       <rect x="200" y="-5" width="8" height="10" rx="2" fill="#23545b"/>
+       <text class="ui pill" x="218" y="0" dominant-baseline="central" fill="#6b757e">8 px</text></g>
+    <g transform="translate(0 112)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-4</text>
+       <rect x="200" y="-6" width="12" height="12" rx="2" fill="#23545b"/>
+       <text class="ui pill" x="222" y="0" dominant-baseline="central" fill="#6b757e">12 px</text></g>
+    <g transform="translate(0 140)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-5</text>
+       <rect x="200" y="-7" width="16" height="14" rx="3" fill="#23545b"/>
+       <text class="ui pill" x="226" y="0" dominant-baseline="central" fill="#6b757e">16 px</text></g>
+    <g transform="translate(0 168)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-6</text>
+       <rect x="200" y="-8" width="20" height="16" rx="3" fill="#23545b"/>
+       <text class="ui pill" x="230" y="0" dominant-baseline="central" fill="#6b757e">20 px</text></g>
+    <g transform="translate(0 196)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-7</text>
+       <rect x="200" y="-9" width="24" height="18" rx="3" fill="#23545b"/>
+       <text class="ui pill" x="234" y="0" dominant-baseline="central" fill="#6b757e">24 px · inset default</text></g>
+    <g transform="translate(0 224)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-8</text>
+       <rect x="200" y="-10" width="32" height="20" rx="4" fill="#23545b"/>
+       <text class="ui pill" x="242" y="0" dominant-baseline="central" fill="#6b757e">32 px · section gap</text></g>
+    <g transform="translate(0 252)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-9</text>
+       <rect x="200" y="-11" width="40" height="22" rx="4" fill="#23545b"/>
+       <text class="ui pill" x="250" y="0" dominant-baseline="central" fill="#6b757e">40 px</text></g>
+    <g transform="translate(0 280)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-10</text>
+       <rect x="200" y="-12" width="48" height="24" rx="5" fill="#23545b"/>
+       <text class="ui pill" x="258" y="0" dominant-baseline="central" fill="#6b757e">48 px</text></g>
+    <g transform="translate(0 308)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-11</text>
+       <rect x="200" y="-13" width="64" height="26" rx="6" fill="#23545b"/>
+       <text class="ui pill" x="274" y="0" dominant-baseline="central" fill="#6b757e">64 px</text></g>
+    <g transform="translate(0 336)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-12</text>
+       <rect x="200" y="-14" width="80" height="28" rx="6" fill="#23545b"/>
+       <text class="ui pill" x="290" y="0" dominant-baseline="central" fill="#6b757e">80 px</text></g>
+    <g transform="translate(0 364)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-13</text>
+       <rect x="200" y="-15" width="96" height="30" rx="7" fill="#23545b"/>
+       <text class="ui pill" x="306" y="0" dominant-baseline="central" fill="#6b757e">96 px</text></g>
+    <g transform="translate(0 392)"><text class="mono" x="40" y="0" dominant-baseline="central" fill="#0f1316">--space-14</text>
+       <rect x="200" y="-16" width="128" height="32" rx="8" fill="#23545b"/>
+       <text class="ui pill" x="338" y="0" dominant-baseline="central" fill="#6b757e">128 px · hero gap</text></g>
+  </g>
+
+  <!-- Application rhythm callout -->
+  <g transform="translate(720 110)">
+    <rect width="440" height="320" rx="16" fill="#f7f9fa" stroke="#dde2e6"/>
+    <text class="ui pill" x="24" y="34" font-size="13" letter-spacing="1" fill="#23545b">APPLICATION RHYTHM</text>
+
+    <!-- inset -->
+    <g transform="translate(24 60)">
+      <text class="ui" x="0" y="0" font-size="13" font-weight="600" fill="#0f1316">Inset</text>
+      <text class="ui" x="0" y="20" font-size="12" fill="#6b757e">padding inside containers</text>
+      <text class="mono" x="0" y="40" font-size="11" fill="#23545b">--space-5  ·  --space-7  ·  --space-8</text>
+    </g>
+
+    <!-- stack -->
+    <g transform="translate(24 144)">
+      <text class="ui" x="0" y="0" font-size="13" font-weight="600" fill="#0f1316">Stack</text>
+      <text class="ui" x="0" y="20" font-size="12" fill="#6b757e">vertical gap between siblings</text>
+      <text class="mono" x="0" y="40" font-size="11" fill="#23545b">--space-3  ·  --space-5  ·  --space-8</text>
+    </g>
+
+    <!-- inline -->
+    <g transform="translate(24 228)">
+      <text class="ui" x="0" y="0" font-size="13" font-weight="600" fill="#0f1316">Inline</text>
+      <text class="ui" x="0" y="20" font-size="12" fill="#6b757e">horizontal gap within a row</text>
+      <text class="mono" x="0" y="40" font-size="11" fill="#23545b">--space-2  ·  --space-3</text>
+    </g>
+  </g>
+</svg>

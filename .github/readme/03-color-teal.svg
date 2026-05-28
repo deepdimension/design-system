@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Teal color ramp">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+  </style>
+
+  <rect width="1200" height="420" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Teal — Brand Primary</text>
+  <text class="ui sub" x="40" y="74" font-size="13">10-step ramp · semantic anchor at <tspan font-family="ui-monospace,Menlo,monospace" fill="#174045">--color-teal-500 → --action-primary</tspan></text>
+
+  <!-- Swatches: 10 across, 100w + 12 gap, left margin 40, right margin 52 -->
+  <g transform="translate(40 110)">
+    <!-- 50 -->
+    <g transform="translate(0 0)">
+      <rect width="100" height="160" rx="14" fill="#f0f6f7" stroke="#dde2e6"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#23545b">50</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#23545b">#f0f6f7</text>
+    </g>
+    <!-- 100 -->
+    <g transform="translate(112 0)">
+      <rect width="100" height="160" rx="14" fill="#c1d9de"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#174045">100</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#174045">#c1d9de</text>
+    </g>
+    <!-- 200 -->
+    <g transform="translate(224 0)">
+      <rect width="100" height="160" rx="14" fill="#9ec1c6"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#174045">200</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#174045">#9ec1c6</text>
+    </g>
+    <!-- 300 -->
+    <g transform="translate(336 0)">
+      <rect width="100" height="160" rx="14" fill="#5c9396"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">300</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#5c9396</text>
+    </g>
+    <!-- 400 -->
+    <g transform="translate(448 0)">
+      <rect width="100" height="160" rx="14" fill="#297376"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">400</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#297376</text>
+    </g>
+    <!-- 500 anchor -->
+    <g transform="translate(560 0)">
+      <rect width="100" height="160" rx="14" fill="#23545b"/>
+      <circle cx="85" cy="20" r="5" fill="#ff6b5e"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">500</text>
+      <text class="ui"      x="14" y="80" font-size="11" font-weight="600" fill="#ffffff">anchor</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#23545b</text>
+    </g>
+    <!-- 600 -->
+    <g transform="translate(672 0)">
+      <rect width="100" height="160" rx="14" fill="#1d4951"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">600</text>
+      <text class="ui"      x="14" y="80" font-size="11" font-weight="600" fill="#c1d9de">hover</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#1d4951</text>
+    </g>
+    <!-- 700 -->
+    <g transform="translate(784 0)">
+      <rect width="100" height="160" rx="14" fill="#174045"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">700</text>
+      <text class="ui"      x="14" y="80" font-size="11" font-weight="600" fill="#c1d9de">active</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#174045</text>
+    </g>
+    <!-- 800 -->
+    <g transform="translate(896 0)">
+      <rect width="100" height="160" rx="14" fill="#093036"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">800</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#093036</text>
+    </g>
+    <!-- 900 -->
+    <g transform="translate(1008 0)">
+      <rect width="100" height="160" rx="14" fill="#013137"/>
+      <text class="ui pill" x="14" y="28" font-size="14" fill="#ffffff">900</text>
+      <text class="mono"     x="14" y="142" font-size="11" fill="#ffffff">#013137</text>
+    </g>
+  </g>
+
+  <!-- Semantic mapping band -->
+  <g transform="translate(40 300)">
+    <text class="ui pill" x="0" y="0" font-size="11" letter-spacing="1" fill="#6b757e">SEMANTIC MAPPING</text>
+    <g transform="translate(0 16)">
+      <rect width="1120" height="80" rx="14" fill="#f7f9fa" stroke="#dde2e6"/>
+      <g transform="translate(24 40)">
+        <rect x="0"   y="-10" width="20" height="20" rx="6" fill="#f0f6f7" stroke="#dde2e6"/>
+        <text class="mono" x="32" y="0" dominant-baseline="central" font-size="12" fill="#0f1316">--bg-brand-subtle</text>
+        <text class="ui"   x="32" y="16" dominant-baseline="central" font-size="11" fill="#6b757e">callout backgrounds</text>
+      </g>
+      <g transform="translate(290 40)">
+        <rect x="0"   y="-10" width="20" height="20" rx="6" fill="#23545b"/>
+        <text class="mono" x="32" y="0" dominant-baseline="central" font-size="12" fill="#0f1316">--action-primary</text>
+        <text class="ui"   x="32" y="16" dominant-baseline="central" font-size="11" fill="#6b757e">primary CTA / brand</text>
+      </g>
+      <g transform="translate(560 40)">
+        <rect x="0"   y="-10" width="20" height="20" rx="6" fill="#1d4951"/>
+        <text class="mono" x="32" y="0" dominant-baseline="central" font-size="12" fill="#0f1316">--action-primary-hover</text>
+        <text class="ui"   x="32" y="16" dominant-baseline="central" font-size="11" fill="#6b757e">CTA hover</text>
+      </g>
+      <g transform="translate(840 40)">
+        <rect x="0"   y="-10" width="20" height="20" rx="6" fill="#23545b"/>
+        <text class="mono" x="32" y="0" dominant-baseline="central" font-size="12" fill="#0f1316">--border-brand</text>
+        <text class="ui"   x="32" y="16" dominant-baseline="central" font-size="11" fill="#6b757e">brand border / focus</text>
+      </g>
+    </g>
+  </g>
+</svg>

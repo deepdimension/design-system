@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Badge — variants">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+    .b     { font-weight: 500; }
+    .col   { font-weight: 700; fill: #6b757e; letter-spacing: 0.5px; }
+  </style>
+
+  <rect width="1200" height="320" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Badge — status + brand</text>
+  <text class="ui sub" x="40" y="74" font-size="13">Pill radius · caption-1 weight 500 · status colors carry meaning, not decoration.</text>
+
+  <!-- Section labels -->
+  <text class="ui col" x="40" y="120" font-size="11">WITH DOT</text>
+  <text class="ui col" x="40" y="200" font-size="11">SOLID</text>
+  <text class="ui col" x="40" y="280" font-size="11">BRAND / NEUTRAL</text>
+
+  <!-- Row 1: dot badges (success / warning / error / info) -->
+  <g transform="translate(180 110)">
+    <g>
+      <rect width="100" height="28" rx="14" fill="#d8f3e0"/>
+      <circle cx="16" cy="14" r="4" fill="#1fa363"/>
+      <text class="ui b" x="28" y="14" dominant-baseline="central" font-size="12" fill="#147547">Stable</text>
+    </g>
+    <g transform="translate(120 0)">
+      <rect width="100" height="28" rx="14" fill="#fff2cc"/>
+      <circle cx="16" cy="14" r="4" fill="#f5a623"/>
+      <text class="ui b" x="28" y="14" dominant-baseline="central" font-size="12" fill="#a86d0f">Beta</text>
+    </g>
+    <g transform="translate(240 0)">
+      <rect width="120" height="28" rx="14" fill="#ffe1de"/>
+      <circle cx="16" cy="14" r="4" fill="#e53935"/>
+      <text class="ui b" x="28" y="14" dominant-baseline="central" font-size="12" fill="#a8201d">Breaking</text>
+    </g>
+    <g transform="translate(380 0)">
+      <rect width="100" height="28" rx="14" fill="#d6ecfb"/>
+      <circle cx="16" cy="14" r="4" fill="#2b8ee5"/>
+      <text class="ui b" x="28" y="14" dominant-baseline="central" font-size="12" fill="#19609e">Info</text>
+    </g>
+    <g transform="translate(500 0)">
+      <rect width="120" height="28" rx="14" fill="#f0f6f7" stroke="#9ec1c6"/>
+      <circle cx="16" cy="14" r="4" fill="#23545b"/>
+      <text class="ui b" x="28" y="14" dominant-baseline="central" font-size="12" fill="#174045">Live now</text>
+    </g>
+  </g>
+
+  <!-- Row 2: solid badges -->
+  <g transform="translate(180 190)">
+    <g>
+      <rect width="84" height="28" rx="14" fill="#1fa363"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Success</text>
+    </g>
+    <g transform="translate(104 0)">
+      <rect width="84" height="28" rx="14" fill="#f5a623"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Warn</text>
+    </g>
+    <g transform="translate(208 0)">
+      <rect width="84" height="28" rx="14" fill="#e53935"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Error</text>
+    </g>
+    <g transform="translate(312 0)">
+      <rect width="84" height="28" rx="14" fill="#2b8ee5"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Info</text>
+    </g>
+    <g transform="translate(416 0)">
+      <rect width="84" height="28" rx="14" fill="#23545b"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Brand</text>
+    </g>
+    <g transform="translate(520 0)">
+      <rect width="84" height="28" rx="14" fill="#ff6b5e"/>
+      <text class="ui b" x="42" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">Accent</text>
+    </g>
+  </g>
+
+  <!-- Row 3: brand / neutral / count -->
+  <g transform="translate(180 270)">
+    <g>
+      <rect width="148" height="28" rx="14" fill="#f0f6f7"/>
+      <text class="ui b" x="74" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#174045">@deepdimension</text>
+    </g>
+    <g transform="translate(168 0)">
+      <rect width="60" height="28" rx="14" fill="#eef1f3"/>
+      <text class="ui b" x="30" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#363d45">v0.1</text>
+    </g>
+    <g transform="translate(248 0)">
+      <rect width="80" height="28" rx="14" fill="#ffe4e0"/>
+      <text class="ui b" x="40" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#8a2e25">NEW</text>
+    </g>
+    <g transform="translate(348 0)">
+      <rect width="36" height="28" rx="14" fill="#23545b"/>
+      <text class="ui b" x="18" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">3</text>
+    </g>
+    <g transform="translate(404 0)">
+      <rect width="44" height="28" rx="14" fill="#ff6b5e"/>
+      <text class="ui b" x="22" y="14" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">12</text>
+    </g>
+  </g>
+</svg>

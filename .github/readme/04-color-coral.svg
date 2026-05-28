@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Coral color ramp">
+  <style>
+    .ui    { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .h     { font-weight: 800; fill: #0f1316; letter-spacing: -0.3px; }
+    .sub   { font-weight: 500; fill: #6b757e; }
+    .pill  { font-weight: 700; }
+  </style>
+
+  <rect width="1200" height="420" fill="#ffffff"/>
+
+  <text class="ui h"   x="40" y="48" font-size="22">Coral — Brand Accent</text>
+  <text class="ui sub" x="40" y="74" font-size="13">5-step ramp · <tspan font-family="ui-monospace,Menlo,monospace" fill="#8a2e25">--color-coral-500 → --action-accent</tspan> · used <tspan font-weight="700" fill="#8a2e25">at most once per view</tspan>.</text>
+
+  <!-- Swatches: 5 across, 208w + 20 gap -->
+  <g transform="translate(40 110)">
+    <g transform="translate(0 0)">
+      <rect width="208" height="160" rx="14" fill="#ffe4e0"/>
+      <text class="ui pill" x="18" y="32" font-size="16" fill="#8a2e25">100</text>
+      <text class="mono"     x="18" y="142" font-size="11" fill="#8a2e25">#ffe4e0</text>
+    </g>
+    <g transform="translate(228 0)">
+      <rect width="208" height="160" rx="14" fill="#ffa89f"/>
+      <text class="ui pill" x="18" y="32" font-size="16" fill="#8a2e25">300</text>
+      <text class="mono"     x="18" y="142" font-size="11" fill="#8a2e25">#ffa89f</text>
+    </g>
+    <g transform="translate(456 0)">
+      <rect width="208" height="160" rx="14" fill="#ff6b5e"/>
+      <circle cx="190" cy="22" r="5" fill="#ffffff" stroke="#8a2e25" stroke-width="1.5"/>
+      <text class="ui pill" x="18" y="32" font-size="16" fill="#ffffff">500</text>
+      <text class="ui"      x="18" y="86" font-size="12" font-weight="600" fill="#ffffff">brand accent</text>
+      <text class="mono"     x="18" y="142" font-size="11" fill="#ffffff">#ff6b5e</text>
+    </g>
+    <g transform="translate(684 0)">
+      <rect width="208" height="160" rx="14" fill="#d94b3f"/>
+      <text class="ui pill" x="18" y="32" font-size="16" fill="#ffffff">700</text>
+      <text class="ui"      x="18" y="86" font-size="12" font-weight="600" fill="#ffe4e0">accent hover</text>
+      <text class="mono"     x="18" y="142" font-size="11" fill="#ffffff">#d94b3f</text>
+    </g>
+    <g transform="translate(912 0)">
+      <rect width="208" height="160" rx="14" fill="#8a2e25"/>
+      <text class="ui pill" x="18" y="32" font-size="16" fill="#ffffff">900</text>
+      <text class="mono"     x="18" y="142" font-size="11" fill="#ffffff">#8a2e25</text>
+    </g>
+  </g>
+
+  <!-- Usage band -->
+  <g transform="translate(40 300)">
+    <text class="ui pill" x="0" y="0" font-size="11" letter-spacing="1" fill="#6b757e">WHEN TO USE CORAL</text>
+    <g transform="translate(0 16)">
+      <rect width="1120" height="80" rx="14" fill="#fff5f3" stroke="#ffc8c0"/>
+      <text class="ui" x="24" y="34" font-size="13" font-weight="600" fill="#8a2e25">✓ Hero CTA · highlighted badge · single focal action</text>
+      <text class="ui" x="24" y="58" font-size="13" font-weight="600" fill="#8a2e25">✗ Background fills · multiple CTAs · decorative borders</text>
+      <text class="ui" x="780" y="46" font-size="12" font-weight="500" fill="#a85048" dominant-baseline="central">
+        “If you reach for coral twice on a screen, the second one is wrong.”
+      </text>
+    </g>
+  </g>
+</svg>
