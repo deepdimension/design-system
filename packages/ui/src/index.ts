@@ -15,10 +15,8 @@ export {
 } from "./components/Card";
 export {
   Logo,
-  Mark,
   Wordmark,
   type LogoProps,
-  type WordmarkProps,
-  type WordmarkLang,
-  type WordmarkLayout,
+  type LogoLang,
+  type LogoLayout,
 } from "./components/Logo";

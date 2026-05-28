@@ -14,7 +14,9 @@ If you're working in this repo, prefer existing patterns over inventing new ones
 
 ## Identity in one line
 
-> A Korean tech brand using teal as primary, coral as a single accent, generous radii and soft shadows, Korean-first typography (에이투지체 display + Freesentation body), comfortable density. Grounded · Considered · Approachable.
+> A Korean **3D / AI visual-solution** company (tagline: *3D AI Visual Solution*) using teal as primary, coral as a single accent, generous radii and soft shadows, Korean-first typography (에이투지체 display + Freesentation body), comfortable density. Grounded · Considered · Approachable.
+
+Visual-solution context matters: outputs should read as **technically confident** (precise, calibrated, premium) before they read as friendly. Tossish softness is fine; cute is not.
 
 If you can't recall a value, **read the token name** — it usually tells you the answer (`--bg-default`, `--text-strong`, `--action-primary`).
 

@@ -3,7 +3,8 @@
 > Source of truth for **Claude Design**. This file describes every decision in our brand and design system.
 > When Claude Design ingests this file it will generate `colors_and_type.css`, `preview/`, `index.html`, and `SKILL.md` from the specs below.
 >
-> - **Brand:** DeepDimension (딥디멘션)
+> - **Brand:** DeepDimension (딥디멘션) — Korean **3D / AI visual-solution** company
+> - **Tagline:** 3D AI VISUAL SOLUTION
 > - **Repo:** `deepdimension/design-system`
 > - **Target stack:** React + Tailwind + Next.js
 > - **Version:** 0.1 (Foundation locked)

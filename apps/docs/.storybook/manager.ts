@@ -6,7 +6,7 @@ const deepdimensionTheme = create({
 
   brandTitle: "DeepDimension Design System",
   brandUrl: "https://github.com/deepdimension/design-system",
-  brandImage: "/logo.svg",
+  brandImage: "/logo.png",
   brandTarget: "_self",
 
   // Brand colors — pulled from 00-foundation/tokens.json
