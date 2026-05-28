@@ -1,9 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 32" width="220" height="32" role="img" aria-label="DeepDimension Design System">
-  <text x="0" y="22"
-    font-family="에이투지체, A2GCH, Pretendard, system-ui, sans-serif"
-    font-weight="800"
-    font-size="22"
-    letter-spacing="-0.5"
-    fill="#23545b">DeepDimension</text>
-  <circle cx="192" cy="14" r="4" fill="#ff6b5e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="420" height="100" role="img" aria-label="DeepDimension — 3D AI Visual Solution">
+  <title>DeepDimension</title>
+  <!-- D mark (placeholder) -->
+  <g transform="translate(0,0)">
+    <defs>
+      <linearGradient id="wm-en-h-mark-front" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#297376"/>
+        <stop offset="100%" stop-color="#013137"/>
+      </linearGradient>
+      <linearGradient id="wm-en-h-mark-side" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#c1d9de"/>
+        <stop offset="100%" stop-color="#5c9396"/>
+      </linearGradient>
+      <linearGradient id="wm-en-h-mark-top" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#5c9396"/>
+        <stop offset="100%" stop-color="#093036"/>
+      </linearGradient>
+    </defs>
+    <path d="M 0 18 L 14 8 L 14 92 L 0 82 Z" fill="url(#wm-en-h-mark-side)"/>
+    <path d="M 14 8 L 60 8 Q 92 8 92 50 L 78 50 Q 78 22 60 22 L 14 22 Z" fill="url(#wm-en-h-mark-top)"/>
+    <path d="M 14 22 L 60 22 Q 92 22 92 60 Q 92 92 60 92 L 14 92 Z M 28 36 L 28 78 L 60 78 Q 78 78 78 60 Q 78 36 60 36 Z" fill="url(#wm-en-h-mark-front)" fill-rule="evenodd"/>
+  </g>
+  <!-- Wordmark + tagline -->
+  <g transform="translate(112,0)" fill="#013137">
+    <text x="0" y="42" font-family="에이투지체, A2GCH, system-ui, sans-serif" font-weight="900" font-size="34" letter-spacing="-0.5">DEEP</text>
+    <text x="0" y="76" font-family="에이투지체, A2GCH, system-ui, sans-serif" font-weight="900" font-size="34" letter-spacing="-0.5">DIMENSION</text>
+    <text x="2" y="95" font-family="Freesentation, system-ui, sans-serif" font-weight="600" font-size="10" letter-spacing="2.5" fill="#23545b">3D AI VISUAL SOLUTION</text>
+  </g>
 </svg>

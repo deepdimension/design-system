@@ -13,3 +13,12 @@ export {
   cardVariants,
   type CardProps,
 } from "./components/Card";
+export {
+  Logo,
+  Mark,
+  Wordmark,
+  type LogoProps,
+  type WordmarkProps,
+  type WordmarkLang,
+  type WordmarkLayout,
+} from "./components/Logo";

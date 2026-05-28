@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100" role="img" aria-label="딥 디멘션 — 3D AI Visual Solution">
+  <title>딥 디멘션</title>
+  <defs>
+    <linearGradient id="wm-ko-h-front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#297376"/>
+      <stop offset="100%" stop-color="#013137"/>
+    </linearGradient>
+    <linearGradient id="wm-ko-h-side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c1d9de"/>
+      <stop offset="100%" stop-color="#5c9396"/>
+    </linearGradient>
+    <linearGradient id="wm-ko-h-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5c9396"/>
+      <stop offset="100%" stop-color="#093036"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,0)">
+    <path d="M 0 18 L 14 8 L 14 92 L 0 82 Z" fill="url(#wm-ko-h-side)"/>
+    <path d="M 14 8 L 60 8 Q 92 8 92 50 L 78 50 Q 78 22 60 22 L 14 22 Z" fill="url(#wm-ko-h-top)"/>
+    <path d="M 14 22 L 60 22 Q 92 22 92 60 Q 92 92 60 92 L 14 92 Z M 28 36 L 28 78 L 60 78 Q 78 78 78 60 Q 78 36 60 36 Z" fill="url(#wm-ko-h-front)" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(112,0)" fill="#013137">
+    <text x="0" y="62" font-family="에이투지체, A2GCH, system-ui, sans-serif" font-weight="900" font-size="44" letter-spacing="-1">딥 디멘션</text>
+    <text x="2" y="88" font-family="Freesentation, system-ui, sans-serif" font-weight="600" font-size="10" letter-spacing="2.5" fill="#23545b">3D AI VISUAL SOLUTION</text>
+  </g>
+</svg>
