@@ -75,7 +75,7 @@ export const CardTitle = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <h3
     ref={ref}
-    className={cn("text-title-3 text-[var(--text-strong)]", className)}
+    className={cn("text-title-2 text-[var(--text-strong)]", className)}
     {...props}
   />
 ));

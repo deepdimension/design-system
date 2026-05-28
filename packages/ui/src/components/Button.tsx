@@ -62,7 +62,7 @@ const buttonVariants = cva(
       size: {
         sm: "h-8 px-3 text-[13px] rounded-[var(--radius-md)]",
         md: "h-10 px-4 text-sm rounded-[var(--radius-md)]",
-        lg: "h-12 px-5 text-base rounded-[var(--radius-md)]",
+        lg: "h-12 px-6 text-[17px] tracking-[-0.2px] font-extrabold rounded-[var(--radius-md)] [font-family:에이투지체,A2GCH,system-ui,sans-serif]",
       },
     },
     defaultVariants: {
