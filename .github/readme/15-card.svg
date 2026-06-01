@@ -86,9 +86,9 @@
         <text x="22" y="22" text-anchor="middle" dominant-baseline="central"
               font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff">3D</text>
       </g>
-      <text class="ui ct" x="24" y="100" font-size="18" fill="#ffffff">Inverse surface</text>
-      <text class="ui cb" x="24" y="130" font-size="14" fill="#c2c9d0">Dark sections invert text + borders.</text>
-      <text class="ui cb" x="24" y="150" font-size="14" fill="#c2c9d0">Same tokens, different mapping.</text>
+      <text class="ui ct" x="24" y="100" font-size="18" style="fill:#ffffff">Inverse surface</text>
+      <text class="ui cb" x="24" y="130" font-size="14" style="fill:#c2c9d0">Dark sections invert text + borders.</text>
+      <text class="ui cb" x="24" y="150" font-size="14" style="fill:#c2c9d0">Same tokens, different mapping.</text>
       <g transform="translate(24 208)">
         <rect width="140" height="40" rx="10" fill="#ffffff"/>
         <text class="ui btn" x="70" y="20" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#0f1316">View tokens</text>
