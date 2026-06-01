@@ -14,6 +14,14 @@
 
 ---
 
+<div align="center">
+
+<img src=".github/readme/00-style-guide-banner.png" alt="DeepDimension Design System — style guide overview" width="100%" />
+
+</div>
+
+---
+
 ## What this is
 
 **3DS** is the design system that every DeepDimension surface — product, marketing, internal tools — is built from. It is **one decision per concept**, exposed as tokens, enforced by components, and documented end-to-end in [`DESIGN.md`](./DESIGN.md).
