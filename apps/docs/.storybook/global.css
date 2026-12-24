@@ -4,7 +4,7 @@
 
 html,
 body {
-  font-family: var(--font-body);
+  font-family: var(--font-family-body);
   color: var(--text-default);
   background: var(--bg-default);
   margin: 0;

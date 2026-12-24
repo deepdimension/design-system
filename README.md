@@ -35,7 +35,7 @@
 | **Stack** | React 19 · Tailwind v4 · CVA · Radix Slot · tsup · Storybook 10 |
 | **Tokens** | W3C DTCG → Style Dictionary v4 → `@deepdimension/tokens` |
 | **Type** | 에이투지체 (display) + Freesentation (body) — bundled under `brand/fonts/` |
-| **Catalog** | Storybook at `apps/docs` (`pnpm docs`) |
+| **Catalog** | Storybook at `apps/docs` (`pnpm run docs`) |
 
 ---
 
@@ -192,7 +192,7 @@ The full list lives in [`DESIGN.md §7`](./DESIGN.md#7-dos-and-donts). The short
 ```bash
 pnpm install
 pnpm build         # build @deepdimension/tokens + @deepdimension/ui
-pnpm docs          # open Storybook on http://localhost:6006
+pnpm run docs      # open Storybook on http://localhost:6006
 ```
 
 ```tsx
@@ -256,7 +256,7 @@ CONTRIBUTING.md       How to add a token or component
 - **Designing a screen?** → [`SKILL.md`](./SKILL.md) — operating rules + screen-generation recipe.
 - **Reading the system end-to-end?** → [`DESIGN.md`](./DESIGN.md) — the canonical 9-section spec.
 - **Adding a token or component?** → [`CONTRIBUTING.md`](./CONTRIBUTING.md).
-- **Browsing variants in the browser?** → `pnpm docs`.
+- **Browsing variants in the browser?** → `pnpm run docs`.
 - **Foundation deep dive?** → [`00-foundation/README.md`](./00-foundation/README.md).
 
 ---

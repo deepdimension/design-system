@@ -77,6 +77,7 @@ export const Swatch: React.FC<{
       <div
         className="h-16 w-full"
         style={{ background: bg }}
+        role="img"
         aria-label={`${name} sample`}
       />
       <div className="flex flex-col gap-0.5 px-3 pb-3">
